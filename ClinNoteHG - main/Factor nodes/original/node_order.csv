@@ -1,0 +1,697 @@
+matrix_row,node_id,group,factor,value,name,n_admissions,ibkh_primary_ids,name_contains_obsolete
+0,CLINICAL|BP_DIA|60-<80,CLINICAL,BP_DIA,60-<80,diastolic blood pressure: at least 60 and below 80 millimeters of mercury,1728,,
+1,CLINICAL|BP_DIA|80-<90,CLINICAL,BP_DIA,80-<90,diastolic blood pressure: at least 80 and below 90 millimeters of mercury,492,,
+2,CLINICAL|BP_DIA|90-120,CLINICAL,BP_DIA,90-120,diastolic blood pressure: 90 to 120 millimeters of mercury inclusive,413,,
+3,CLINICAL|BP_DIA|<60,CLINICAL,BP_DIA,<60,diastolic blood pressure: below 60 millimeters of mercury,1435,,
+4,CLINICAL|BP_DIA|>120,CLINICAL,BP_DIA,>120,diastolic blood pressure: above 120 millimeters of mercury,46,,
+5,CLINICAL|BP_SYS|120-<130,CLINICAL,BP_SYS,120-<130,systolic blood pressure: at least 120 and below 130 millimeters of mercury,672,,
+6,CLINICAL|BP_SYS|130-<140,CLINICAL,BP_SYS,130-<140,systolic blood pressure: at least 130 and below 140 millimeters of mercury,577,,
+7,CLINICAL|BP_SYS|140-180,CLINICAL,BP_SYS,140-180,systolic blood pressure: 140 to 180 millimeters of mercury inclusive,929,,
+8,CLINICAL|BP_SYS|90-<120,CLINICAL,BP_SYS,90-<120,systolic blood pressure: at least 90 and below 120 millimeters of mercury,1509,,
+9,CLINICAL|BP_SYS|<90,CLINICAL,BP_SYS,<90,systolic blood pressure: below 90 millimeters of mercury,310,,
+10,CLINICAL|BP_SYS|>180,CLINICAL,BP_SYS,>180,systolic blood pressure: above 180 millimeters of mercury,182,,
+11,CLINICAL|HR|111-130,CLINICAL,HR,111-130,heart rate: 111 to 130 beats per minute,320,,
+12,CLINICAL|HR|41-50,CLINICAL,HR,41-50,heart rate: 41 to 50 beats per minute,76,,
+13,CLINICAL|HR|51-90,CLINICAL,HR,51-90,heart rate: 51 to 90 beats per minute,2323,,
+14,CLINICAL|HR|91-110,CLINICAL,HR,91-110,heart rate: 91 to 110 beats per minute,869,,
+15,CLINICAL|HR|<=40,CLINICAL,HR,<=40,heart rate: at or below 40 beats per minute,40,,
+16,CLINICAL|HR|>=131,CLINICAL,HR,>=131,heart rate: at or above 131 beats per minute,118,,
+17,CLINICAL|RR|12-20,CLINICAL,RR,12-20,respiratory rate: 12 to 20 breaths per minute,2178,,
+18,CLINICAL|RR|21-24,CLINICAL,RR,21-24,respiratory rate: 21 to 24 breaths per minute,618,,
+19,CLINICAL|RR|9-11,CLINICAL,RR,9-11,respiratory rate: 9 to 11 breaths per minute,35,,
+20,CLINICAL|RR|<=8,CLINICAL,RR,<=8,respiratory rate: at or below 8 breaths per minute,11,,
+21,CLINICAL|RR|>=25,CLINICAL,RR,>=25,respiratory rate: at or above 25 breaths per minute,492,,
+22,CLINICAL|SPO2|92-93,CLINICAL,SPO2,92-93,oxygen saturation: 92 to 93 percent,336,,
+23,CLINICAL|SPO2|94-95,CLINICAL,SPO2,94-95,oxygen saturation: 94 to 95 percent,668,,
+24,CLINICAL|SPO2|<=91,CLINICAL,SPO2,<=91,oxygen saturation: at or below 91 percent,381,,
+25,CLINICAL|SPO2|>=96,CLINICAL,SPO2,>=96,oxygen saturation: at or above 96 percent,2370,,
+26,CLINICAL|Temperature|35.1-36.0,CLINICAL,Temperature,35.1-36.0,body temperature: 35.1 to 36.0 degrees Celsius,493,,
+27,CLINICAL|Temperature|36.1-38.0,CLINICAL,Temperature,36.1-38.0,body temperature: 36.1 to 38.0 degrees Celsius,2178,,
+28,CLINICAL|Temperature|38.1-39.0,CLINICAL,Temperature,38.1-39.0,body temperature: 38.1 to 39.0 degrees Celsius,234,,
+29,CLINICAL|Temperature|<=35.0,CLINICAL,Temperature,<=35.0,body temperature: at or below 35.0 degrees Celsius,87,,
+30,CLINICAL|Temperature|>=39.1,CLINICAL,Temperature,>=39.1,body temperature: at or above 39.1 degrees Celsius,108,,
+31,DIAGNOSIS|abdominal aortic aneurysm,DIAGNOSIS,diagnosis,abdominal aortic aneurysm,abdominal aortic aneurysm,14,"[""DOID:7693""]",False
+32,DIAGNOSIS|abdominal pain,DIAGNOSIS,diagnosis,abdominal pain,abdominal pain,9,"[""PharmGKB:PA446220""]",False
+33,DIAGNOSIS|abscess,DIAGNOSIS,diagnosis,abscess,abscess,1,"[""PharmGKB:PA443235""]",False
+34,DIAGNOSIS|acalculous cholecystitis,DIAGNOSIS,diagnosis,acalculous cholecystitis,acalculous cholecystitis,3,"[""DOID:2828""]",False
+35,DIAGNOSIS|achalasia,DIAGNOSIS,diagnosis,achalasia,achalasia,2,"[""DOID:9164""]",False
+36,DIAGNOSIS|acidosis,DIAGNOSIS,diagnosis,acidosis,acidosis,1,"[""PharmGKB:PA443242""]",False
+37,DIAGNOSIS|acute cholangitis,DIAGNOSIS,diagnosis,acute cholangitis,acute cholangitis,2,"[""DOID:14271""]",False
+38,DIAGNOSIS|acute cholecystitis nos,DIAGNOSIS,diagnosis,acute cholecystitis nos,acute cholecystitis nos,7,"[""PharmGKB:PA165108810""]",False
+39,DIAGNOSIS|acute coronary syndrome,DIAGNOSIS,diagnosis,acute coronary syndrome,acute coronary syndrome,6,"[""PharmGKB:PA165108401""]",False
+40,DIAGNOSIS|acute cystitis,DIAGNOSIS,diagnosis,acute cystitis,acute cystitis,1,"[""DOID:13148""]",False
+41,DIAGNOSIS|acute inferoposterior infarction,DIAGNOSIS,diagnosis,acute inferoposterior infarction,acute inferoposterior infarction,1,"[""DOID:10648""]",False
+42,DIAGNOSIS|acute kidney failure,DIAGNOSIS,diagnosis,acute kidney failure,acute kidney failure,237,"[""DOID:3021""]",False
+43,DIAGNOSIS|acute kidney tubular necrosis,DIAGNOSIS,diagnosis,acute kidney tubular necrosis,acute kidney tubular necrosis,7,"[""DOID:12556""]",False
+44,DIAGNOSIS|acute myeloid leukemia,DIAGNOSIS,diagnosis,acute myeloid leukemia,acute myeloid leukemia,1,"[""DOID:9119""]",False
+45,DIAGNOSIS|acute myocardial infarction,DIAGNOSIS,diagnosis,acute myocardial infarction,acute myocardial infarction,16,"[""DOID:9408""]",False
+46,DIAGNOSIS|acute pain,DIAGNOSIS,diagnosis,acute pain,acute pain,1,"[""MeSH:D059787""]",False
+47,DIAGNOSIS|acute pancreatitis,DIAGNOSIS,diagnosis,acute pancreatitis,acute pancreatitis,3,"[""DOID:2913"", ""KEGG:H01681""]",False
+48,DIAGNOSIS|addison's disease,DIAGNOSIS,diagnosis,addison's disease,addison's disease,1,"[""DOID:13774""]",False
+49,DIAGNOSIS|adult respiratory distress syndrome,DIAGNOSIS,diagnosis,adult respiratory distress syndrome,adult respiratory distress syndrome,1,"[""DOID:11394""]",False
+50,DIAGNOSIS|agitation,DIAGNOSIS,diagnosis,agitation,agitation,1,"[""PharmGKB:PA166123306""]",False
+51,DIAGNOSIS|alcohol dependence,DIAGNOSIS,diagnosis,alcohol dependence,alcohol dependence,2,"[""DOID:0050741""]",False
+52,DIAGNOSIS|alcoholic hepatitis,DIAGNOSIS,diagnosis,alcoholic hepatitis,alcoholic hepatitis,2,"[""DOID:12351""]",False
+53,DIAGNOSIS|alcoholic liver cirrhosis,DIAGNOSIS,diagnosis,alcoholic liver cirrhosis,alcoholic liver cirrhosis,1,"[""DOID:14018""]",False
+54,DIAGNOSIS|alkalosis,DIAGNOSIS,diagnosis,alkalosis,alkalosis,2,"[""PharmGKB:PA443311""]",False
+55,"DIAGNOSIS|alkalosis, respiratory",DIAGNOSIS,diagnosis,"alkalosis, respiratory","alkalosis, respiratory",1,"[""MeSH:D000472""]",False
+56,DIAGNOSIS|allergic reactions,DIAGNOSIS,diagnosis,allergic reactions,allergic reactions,1,"[""iDISK:DC0492508""]",False
+57,DIAGNOSIS|allergic rhinitis,DIAGNOSIS,diagnosis,allergic rhinitis,allergic rhinitis,2,"[""DOID:4481"", ""KEGG:H01360""]",False
+58,DIAGNOSIS|alzheimer's disease,DIAGNOSIS,diagnosis,alzheimer's disease,alzheimer's disease,5,"[""DOID:10652""]",False
+59,DIAGNOSIS|amyloidosis,DIAGNOSIS,diagnosis,amyloidosis,amyloidosis,1,"[""DOID:9120""]",False
+60,DIAGNOSIS|anal carcinoma,DIAGNOSIS,diagnosis,anal carcinoma,anal carcinoma,1,"[""DOID:4908""]",False
+61,DIAGNOSIS|anaphylactoid reaction,DIAGNOSIS,diagnosis,anaphylactoid reaction,anaphylactoid reaction,1,"[""PharmGKB:PA166123554""]",False
+62,DIAGNOSIS|anaphylaxis,DIAGNOSIS,diagnosis,anaphylaxis,anaphylaxis,1,"[""KEGG:H01359""]",False
+63,DIAGNOSIS|anemia,DIAGNOSIS,diagnosis,anemia,anemia,317,"[""DOID:2355""]",False
+64,"DIAGNOSIS|anemia, iron-deficiency",DIAGNOSIS,diagnosis,"anemia, iron-deficiency","anemia, iron-deficiency",1,"[""PharmGKB:PA446769""]",False
+65,DIAGNOSIS|angina pectoris,DIAGNOSIS,diagnosis,angina pectoris,angina pectoris,1,"[""KEGG:H01632""]",False
+66,"DIAGNOSIS|angina, stable",DIAGNOSIS,diagnosis,"angina, stable","angina, stable",1,"[""MeSH:D060050""]",False
+67,DIAGNOSIS|angioedema,DIAGNOSIS,diagnosis,angioedema,angioedema,6,"[""DOID:1558""]",False
+68,DIAGNOSIS|angioimmunoblastic t-cell lymphoma,DIAGNOSIS,diagnosis,angioimmunoblastic t-cell lymphoma,angioimmunoblastic t-cell lymphoma,1,"[""DOID:0111147""]",False
+69,DIAGNOSIS|angiomyolipoma,DIAGNOSIS,diagnosis,angiomyolipoma,angiomyolipoma,1,"[""DOID:3314""]",False
+70,DIAGNOSIS|ankylosing spondylitis,DIAGNOSIS,diagnosis,ankylosing spondylitis,ankylosing spondylitis,1,"[""DOID:7147""]",False
+71,DIAGNOSIS|anterograde amnesia,DIAGNOSIS,diagnosis,anterograde amnesia,anterograde amnesia,1,"[""DOID:5340""]",False
+72,DIAGNOSIS|antibiotic-associated diarrhea,DIAGNOSIS,diagnosis,antibiotic-associated diarrhea,antibiotic-associated diarrhea,1,"[""iDISK:DC0479262""]",False
+73,DIAGNOSIS|antiphospholipid syndrome,DIAGNOSIS,diagnosis,antiphospholipid syndrome,antiphospholipid syndrome,2,"[""DOID:2988""]",False
+74,DIAGNOSIS|antithrombin iii deficiency,DIAGNOSIS,diagnosis,antithrombin iii deficiency,antithrombin iii deficiency,1,"[""DOID:3755""]",False
+75,DIAGNOSIS|anxiety,DIAGNOSIS,diagnosis,anxiety,anxiety,48,"[""MeSH:D001007""]",False
+76,DIAGNOSIS|anxiety disorder,DIAGNOSIS,diagnosis,anxiety disorder,anxiety disorder,8,"[""DOID:2030""]",False
+77,DIAGNOSIS|aortic aneurysm,DIAGNOSIS,diagnosis,aortic aneurysm,aortic aneurysm,1,"[""DOID:3627""]",False
+78,DIAGNOSIS|aortic dissection,DIAGNOSIS,diagnosis,aortic dissection,aortic dissection,2,"[""DOID:0080685""]",False
+79,DIAGNOSIS|aortic valve disease,DIAGNOSIS,diagnosis,aortic valve disease,aortic valve disease,1,"[""DOID:62""]",False
+80,DIAGNOSIS|aortic valve stenosis,DIAGNOSIS,diagnosis,aortic valve stenosis,aortic valve stenosis,9,"[""DOID:1712""]",False
+81,DIAGNOSIS|aplastic anemia,DIAGNOSIS,diagnosis,aplastic anemia,aplastic anemia,1,"[""DOID:12449"", ""KEGG:H01132""]",False
+82,DIAGNOSIS|appendicitis,DIAGNOSIS,diagnosis,appendicitis,appendicitis,1,"[""DOID:8337""]",False
+83,DIAGNOSIS|arrhythmia ventricular,DIAGNOSIS,diagnosis,arrhythmia ventricular,arrhythmia ventricular,1,"[""iDISK:DC0480201""]",False
+84,DIAGNOSIS|arthritis,DIAGNOSIS,diagnosis,arthritis,arthritis,7,"[""DOID:848""]",False
+85,DIAGNOSIS|asbestosis,DIAGNOSIS,diagnosis,asbestosis,asbestosis,1,"[""DOID:10320""]",False
+86,DIAGNOSIS|ascites,DIAGNOSIS,diagnosis,ascites,ascites,5,"[""PharmGKB:PA443442""]",False
+87,DIAGNOSIS|aspergillosis,DIAGNOSIS,diagnosis,aspergillosis,aspergillosis,1,"[""DOID:13564""]",False
+88,DIAGNOSIS|aspiration pneumonia,DIAGNOSIS,diagnosis,aspiration pneumonia,aspiration pneumonia,49,"[""DOID:0050152""]",False
+89,DIAGNOSIS|aspiration pneumonitis,DIAGNOSIS,diagnosis,aspiration pneumonitis,aspiration pneumonitis,7,"[""DOID:3240""]",False
+90,DIAGNOSIS|asthma,DIAGNOSIS,diagnosis,asthma,asthma,80,"[""DOID:2841""]",False
+91,DIAGNOSIS|ataxia,DIAGNOSIS,diagnosis,ataxia,ataxia,1,"[""PharmGKB:PA443454"", ""iDISK:DC0481837""]",False
+92,DIAGNOSIS|atopic dermatitis,DIAGNOSIS,diagnosis,atopic dermatitis,atopic dermatitis,1,"[""DOID:3310""]",False
+93,DIAGNOSIS|atrial fibrillation,DIAGNOSIS,diagnosis,atrial fibrillation,atrial fibrillation,540,"[""DOID:0060224""]",False
+94,DIAGNOSIS|atrial fibrillation paroxysmal,DIAGNOSIS,diagnosis,atrial fibrillation paroxysmal,atrial fibrillation paroxysmal,69,"[""iDISK:DC0478564""]",False
+95,DIAGNOSIS|atrial flutter,DIAGNOSIS,diagnosis,atrial flutter,atrial flutter,22,"[""PharmGKB:PA443460""]",False
+96,DIAGNOSIS|atrial heart septal defect,DIAGNOSIS,diagnosis,atrial heart septal defect,atrial heart septal defect,3,"[""DOID:1882""]",False
+97,DIAGNOSIS|autoimmune hemolytic anemia,DIAGNOSIS,diagnosis,autoimmune hemolytic anemia,autoimmune hemolytic anemia,5,"[""DOID:718""]",False
+98,DIAGNOSIS|autoimmune hepatitis,DIAGNOSIS,diagnosis,autoimmune hepatitis,autoimmune hepatitis,1,"[""DOID:2048""]",False
+99,DIAGNOSIS|autonomic dysreflexia,DIAGNOSIS,diagnosis,autonomic dysreflexia,autonomic dysreflexia,1,"[""PharmGKB:PA165108257""]",False
+100,DIAGNOSIS|autonomic neuropathy,DIAGNOSIS,diagnosis,autonomic neuropathy,autonomic neuropathy,1,"[""DOID:11504""]",False
+101,DIAGNOSIS|azotemia,DIAGNOSIS,diagnosis,azotemia,azotemia,1,"[""MeSH:D053099""]",False
+102,DIAGNOSIS|back pain,DIAGNOSIS,diagnosis,back pain,back pain,6,"[""PharmGKB:PA443472""]",False
+103,DIAGNOSIS|bacteremia,DIAGNOSIS,diagnosis,bacteremia,bacteremia,25,"[""PharmGKB:PA446327""]",False
+104,DIAGNOSIS|bacterial pneumonia,DIAGNOSIS,diagnosis,bacterial pneumonia,bacterial pneumonia,3,"[""DOID:874""]",False
+105,DIAGNOSIS|bacterial sepsis,DIAGNOSIS,diagnosis,bacterial sepsis,bacterial sepsis,1,"[""DOID:0040085""]",False
+106,DIAGNOSIS|bacterial vaginosis,DIAGNOSIS,diagnosis,bacterial vaginosis,bacterial vaginosis,1,"[""DOID:3385""]",False
+107,DIAGNOSIS|balanitis,DIAGNOSIS,diagnosis,balanitis,balanitis,1,"[""DOID:13033""]",False
+108,DIAGNOSIS|barrett's esophagus,DIAGNOSIS,diagnosis,barrett's esophagus,barrett's esophagus,2,"[""DOID:9206""]",False
+109,DIAGNOSIS|basal cell carcinoma,DIAGNOSIS,diagnosis,basal cell carcinoma,basal cell carcinoma,3,"[""DOID:2513"", ""KEGG:H00039""]",False
+110,DIAGNOSIS|basal ganglia hemorrhage,DIAGNOSIS,diagnosis,basal ganglia hemorrhage,basal ganglia hemorrhage,1,"[""PharmGKB:PA165108597""]",False
+111,DIAGNOSIS|bell's palsy,DIAGNOSIS,diagnosis,bell's palsy,bell's palsy,2,"[""DOID:12506""]",False
+112,DIAGNOSIS|bicuspid aortic valve,DIAGNOSIS,diagnosis,bicuspid aortic valve,bicuspid aortic valve,2,"[""MeSH:C562388""]",False
+113,DIAGNOSIS|bile reflux,DIAGNOSIS,diagnosis,bile reflux,bile reflux,1,"[""DOID:12237""]",False
+114,DIAGNOSIS|bipolar disorder,DIAGNOSIS,diagnosis,bipolar disorder,bipolar disorder,22,"[""DOID:3312""]",False
+115,DIAGNOSIS|bladder calculus,DIAGNOSIS,diagnosis,bladder calculus,bladder calculus,1,"[""DOID:11355""]",False
+116,DIAGNOSIS|bladder neck obstruction,DIAGNOSIS,diagnosis,bladder neck obstruction,bladder neck obstruction,1,"[""DOID:13948""]",False
+117,DIAGNOSIS|bradycardia,DIAGNOSIS,diagnosis,bradycardia,bradycardia,26,"[""PharmGKB:PA443548""]",False
+118,DIAGNOSIS|brain glioblastoma multiforme,DIAGNOSIS,diagnosis,brain glioblastoma multiforme,brain glioblastoma multiforme,1,"[""DOID:3073""]",False
+119,"DIAGNOSIS|brain injuries, diffuse",DIAGNOSIS,diagnosis,"brain injuries, diffuse","brain injuries, diffuse",1,"[""MeSH:D000070625""]",False
+120,DIAGNOSIS|breast cancer,DIAGNOSIS,diagnosis,breast cancer,breast cancer,9,"[""DOID:1612""]",False
+121,DIAGNOSIS|bronchiectasis,DIAGNOSIS,diagnosis,bronchiectasis,bronchiectasis,7,"[""DOID:9563""]",False
+122,DIAGNOSIS|bronchiolitis,DIAGNOSIS,diagnosis,bronchiolitis,bronchiolitis,1,"[""DOID:2942""]",False
+123,DIAGNOSIS|bronchitis,DIAGNOSIS,diagnosis,bronchitis,bronchitis,6,"[""DOID:6132""]",False
+124,"DIAGNOSIS|bronchitis, acute",DIAGNOSIS,diagnosis,"bronchitis, acute","bronchitis, acute",2,"[""iDISK:DC0480642""]",False
+125,DIAGNOSIS|brown-sequard syndrome,DIAGNOSIS,diagnosis,brown-sequard syndrome,brown-sequard syndrome,1,"[""DOID:606""]",False
+126,DIAGNOSIS|bundle-branch block,DIAGNOSIS,diagnosis,bundle-branch block,bundle-branch block,1,"[""PharmGKB:PA443578""]",False
+127,DIAGNOSIS|bursitis,DIAGNOSIS,diagnosis,bursitis,bursitis,1,"[""DOID:2965""]",False
+128,DIAGNOSIS|calciphylaxis,DIAGNOSIS,diagnosis,calciphylaxis,calciphylaxis,3,"[""DOID:4734""]",False
+129,DIAGNOSIS|cancer,DIAGNOSIS,diagnosis,cancer,cancer,1,"[""DOID:162""]",False
+130,DIAGNOSIS|candidemia,DIAGNOSIS,diagnosis,candidemia,candidemia,1,"[""MeSH:D058387""]",False
+131,DIAGNOSIS|cardiac arrest,DIAGNOSIS,diagnosis,cardiac arrest,cardiac arrest,11,"[""DOID:0060319""]",False
+132,"DIAGNOSIS|cardiac output, low",DIAGNOSIS,diagnosis,"cardiac output, low","cardiac output, low",1,"[""PharmGKB:PA443629""]",False
+133,DIAGNOSIS|cardiac tamponade,DIAGNOSIS,diagnosis,cardiac tamponade,cardiac tamponade,3,"[""DOID:115""]",False
+134,DIAGNOSIS|cardiomegaly,DIAGNOSIS,diagnosis,cardiomegaly,cardiomegaly,1,"[""PharmGKB:PA444369""]",False
+135,DIAGNOSIS|cardiomyopathy,DIAGNOSIS,diagnosis,cardiomyopathy,cardiomyopathy,36,"[""DOID:0050700""]",False
+136,DIAGNOSIS|cardiotoxicity,DIAGNOSIS,diagnosis,cardiotoxicity,cardiotoxicity,1,"[""PharmGKB:PA166128121""]",False
+137,DIAGNOSIS|carotid artery disease,DIAGNOSIS,diagnosis,carotid artery disease,carotid artery disease,4,"[""DOID:3407""]",False
+138,DIAGNOSIS|carotid stenosis,DIAGNOSIS,diagnosis,carotid stenosis,carotid stenosis,6,"[""DOID:13001""]",False
+139,DIAGNOSIS|cataracts,DIAGNOSIS,diagnosis,cataracts,cataracts,9,"[""iDISK:DC0479235""]",False
+140,DIAGNOSIS|cecum cancer,DIAGNOSIS,diagnosis,cecum cancer,cecum cancer,1,"[""DOID:1521""]",False
+141,DIAGNOSIS|cellulitis,DIAGNOSIS,diagnosis,cellulitis,cellulitis,27,"[""DOID:3488""]",False
+142,DIAGNOSIS|central retinal artery occlusion,DIAGNOSIS,diagnosis,central retinal artery occlusion,central retinal artery occlusion,1,"[""DOID:13098""]",False
+143,DIAGNOSIS|central sleep apnea,DIAGNOSIS,diagnosis,central sleep apnea,central sleep apnea,1,"[""DOID:9220""]",False
+144,DIAGNOSIS|cerebral hemorrhage,DIAGNOSIS,diagnosis,cerebral hemorrhage,cerebral hemorrhage,1,"[""PharmGKB:PA443669""]",False
+145,DIAGNOSIS|cerebrovascular disease,DIAGNOSIS,diagnosis,cerebrovascular disease,cerebrovascular disease,2,"[""DOID:6713""]",False
+146,DIAGNOSIS|cervical cancer,DIAGNOSIS,diagnosis,cervical cancer,cervical cancer,1,"[""DOID:4362"", ""iDISK:DC0480410""]",False
+147,DIAGNOSIS|cervical spondylosis,DIAGNOSIS,diagnosis,cervical spondylosis,cervical spondylosis,6,"[""iDISK:DC0481139""]",False
+148,DIAGNOSIS|chest pain,DIAGNOSIS,diagnosis,chest pain,chest pain,9,"[""PharmGKB:PA443694""]",False
+149,DIAGNOSIS|cholangiocarcinoma,DIAGNOSIS,diagnosis,cholangiocarcinoma,cholangiocarcinoma,1,"[""DOID:4947""]",False
+150,DIAGNOSIS|cholangitis,DIAGNOSIS,diagnosis,cholangitis,cholangitis,8,"[""DOID:9446""]",False
+151,DIAGNOSIS|cholecystitis,DIAGNOSIS,diagnosis,cholecystitis,cholecystitis,5,"[""DOID:1949""]",False
+152,DIAGNOSIS|choledocholithiasis,DIAGNOSIS,diagnosis,choledocholithiasis,choledocholithiasis,1,"[""DOID:11755""]",False
+153,DIAGNOSIS|cholelithiasis,DIAGNOSIS,diagnosis,cholelithiasis,cholelithiasis,15,"[""DOID:10211"", ""PharmGKB:PA443705""]",False
+154,DIAGNOSIS|chronic eosinophilic pneumonia,DIAGNOSIS,diagnosis,chronic eosinophilic pneumonia,chronic eosinophilic pneumonia,1,"[""DOID:9502""]",False
+155,DIAGNOSIS|chronic fatigue syndrome,DIAGNOSIS,diagnosis,chronic fatigue syndrome,chronic fatigue syndrome,2,"[""DOID:8544""]",False
+156,DIAGNOSIS|chronic kidney disease,DIAGNOSIS,diagnosis,chronic kidney disease,chronic kidney disease,78,"[""DOID:784""]",False
+157,DIAGNOSIS|chronic liver disease,DIAGNOSIS,diagnosis,chronic liver disease,chronic liver disease,1,"[""iDISK:DC0492554""]",False
+158,DIAGNOSIS|chronic lymphocytic leukemia,DIAGNOSIS,diagnosis,chronic lymphocytic leukemia,chronic lymphocytic leukemia,5,"[""DOID:1040""]",False
+159,DIAGNOSIS|chronic myelomonocytic leukemia,DIAGNOSIS,diagnosis,chronic myelomonocytic leukemia,chronic myelomonocytic leukemia,1,"[""DOID:0080188""]",False
+160,DIAGNOSIS|chronic obstructive pulmonary disease,DIAGNOSIS,diagnosis,chronic obstructive pulmonary disease,chronic obstructive pulmonary disease,124,"[""DOID:3083""]",False
+161,DIAGNOSIS|chronic pain,DIAGNOSIS,diagnosis,chronic pain,chronic pain,6,"[""MeSH:D059350""]",False
+162,DIAGNOSIS|chronic pancreatitis,DIAGNOSIS,diagnosis,chronic pancreatitis,chronic pancreatitis,8,"[""KEGG:H01680""]",False
+163,DIAGNOSIS|chronic venous insufficiency,DIAGNOSIS,diagnosis,chronic venous insufficiency,chronic venous insufficiency,2,"[""DOID:0050853""]",False
+164,DIAGNOSIS|chylous ascites,DIAGNOSIS,diagnosis,chylous ascites,chylous ascites,1,"[""MeSH:D002915""]",False
+165,DIAGNOSIS|cirrhosis,DIAGNOSIS,diagnosis,cirrhosis,cirrhosis,18,"[""iDISK:DC0479128""]",False
+166,DIAGNOSIS|clostridium difficile colitis,DIAGNOSIS,diagnosis,clostridium difficile colitis,clostridium difficile colitis,36,"[""DOID:0060185""]",False
+167,DIAGNOSIS|clostridium difficile diarrhea,DIAGNOSIS,diagnosis,clostridium difficile diarrhea,clostridium difficile diarrhea,6,"[""iDISK:DC0479254""]",False
+168,DIAGNOSIS|cocaine abuse,DIAGNOSIS,diagnosis,cocaine abuse,cocaine abuse,4,"[""DOID:809""]",False
+169,DIAGNOSIS|colitis,DIAGNOSIS,diagnosis,colitis,colitis,7,"[""DOID:0060180""]",False
+170,DIAGNOSIS|collagenous colitis,DIAGNOSIS,diagnosis,collagenous colitis,collagenous colitis,1,"[""DOID:0060183""]",False
+171,DIAGNOSIS|colon adenocarcinoma,DIAGNOSIS,diagnosis,colon adenocarcinoma,colon adenocarcinoma,2,"[""DOID:234""]",False
+172,DIAGNOSIS|colon adenoma,DIAGNOSIS,diagnosis,colon adenoma,colon adenoma,3,"[""DOID:0050912""]",False
+173,DIAGNOSIS|colon cancer,DIAGNOSIS,diagnosis,colon cancer,colon cancer,7,"[""DOID:219""]",False
+174,DIAGNOSIS|colonic polyps,DIAGNOSIS,diagnosis,colonic polyps,colonic polyps,5,"[""PharmGKB:PA443757""]",False
+175,DIAGNOSIS|confusion,DIAGNOSIS,diagnosis,confusion,confusion,1,"[""PharmGKB:PA443771""]",False
+176,DIAGNOSIS|congenital central hypoventilation syndrome,DIAGNOSIS,diagnosis,congenital central hypoventilation syndrome,congenital central hypoventilation syndrome,1,"[""DOID:0060731""]",False
+177,DIAGNOSIS|congenital heart disease,DIAGNOSIS,diagnosis,congenital heart disease,congenital heart disease,4,"[""DOID:1682""]",False
+178,DIAGNOSIS|congestive heart failure,DIAGNOSIS,diagnosis,congestive heart failure,congestive heart failure,654,"[""DOID:6000""]",False
+179,DIAGNOSIS|conjunctivitis,DIAGNOSIS,diagnosis,conjunctivitis,conjunctivitis,1,"[""DOID:6195""]",False
+180,DIAGNOSIS|connective tissue disease,DIAGNOSIS,diagnosis,connective tissue disease,connective tissue disease,1,"[""DOID:65""]",False
+181,DIAGNOSIS|constipation,DIAGNOSIS,diagnosis,constipation,constipation,19,"[""DOID:2089""]",False
+182,DIAGNOSIS|constrictive pericarditis,DIAGNOSIS,diagnosis,constrictive pericarditis,constrictive pericarditis,4,"[""DOID:11481""]",False
+183,DIAGNOSIS|contact dermatitis,DIAGNOSIS,diagnosis,contact dermatitis,contact dermatitis,2,"[""DOID:2773""]",False
+184,DIAGNOSIS|cor pulmonale,DIAGNOSIS,diagnosis,cor pulmonale,cor pulmonale,10,"[""DOID:8515""]",False
+185,DIAGNOSIS|coronary artery disease,DIAGNOSIS,diagnosis,coronary artery disease,coronary artery disease,637,"[""DOID:3393""]",False
+186,DIAGNOSIS|coronary artery vasospasm,DIAGNOSIS,diagnosis,coronary artery vasospasm,coronary artery vasospasm,1,"[""DOID:11840""]",False
+187,DIAGNOSIS|coronary disease,DIAGNOSIS,diagnosis,coronary disease,coronary disease,4,"[""PharmGKB:PA443797""]",False
+188,DIAGNOSIS|cortical blindness,DIAGNOSIS,diagnosis,cortical blindness,cortical blindness,1,"[""DOID:11831""]",False
+189,DIAGNOSIS|crest syndrome,DIAGNOSIS,diagnosis,crest syndrome,crest syndrome,2,"[""DOID:0060218""]",False
+190,DIAGNOSIS|crohn's disease,DIAGNOSIS,diagnosis,crohn's disease,crohn's disease,6,"[""DOID:8778""]",False
+191,DIAGNOSIS|cryptogenic organizing pneumonia,DIAGNOSIS,diagnosis,cryptogenic organizing pneumonia,cryptogenic organizing pneumonia,5,"[""DOID:0050157""]",False
+192,DIAGNOSIS|cutaneous candidiasis,DIAGNOSIS,diagnosis,cutaneous candidiasis,cutaneous candidiasis,1,"[""DOID:0080161""]",False
+193,DIAGNOSIS|cutis laxa,DIAGNOSIS,diagnosis,cutis laxa,cutis laxa,1,"[""DOID:3144""]",False
+194,DIAGNOSIS|cyst - pilonidal,DIAGNOSIS,diagnosis,cyst - pilonidal,cyst - pilonidal,1,"[""PharmGKB:PA165108458""]",False
+195,DIAGNOSIS|cystinuria,DIAGNOSIS,diagnosis,cystinuria,cystinuria,2,"[""DOID:9266""]",False
+196,DIAGNOSIS|cystitis,DIAGNOSIS,diagnosis,cystitis,cystitis,2,"[""DOID:1679""]",False
+197,DIAGNOSIS|cytomegalovirus infection; cmv infection,DIAGNOSIS,diagnosis,cytomegalovirus infection; cmv infection,cytomegalovirus infection; cmv infection,1,"[""KEGG:H00368""]",False
+198,DIAGNOSIS|deafness,DIAGNOSIS,diagnosis,deafness,deafness,2,"[""PharmGKB:PA443840""]",False
+199,DIAGNOSIS|decubitus ulcer,DIAGNOSIS,diagnosis,decubitus ulcer,decubitus ulcer,5,"[""DOID:8717""]",False
+200,DIAGNOSIS|deep vein thrombosis,DIAGNOSIS,diagnosis,deep vein thrombosis,deep vein thrombosis,12,"[""KEGG:H01723""]",False
+201,DIAGNOSIS|degenerative disc disease,DIAGNOSIS,diagnosis,degenerative disc disease,degenerative disc disease,2,"[""DOID:90""]",False
+202,DIAGNOSIS|dehydration,DIAGNOSIS,diagnosis,dehydration,dehydration,12,"[""PharmGKB:PA443850""]",False
+203,DIAGNOSIS|dementia,DIAGNOSIS,diagnosis,dementia,dementia,46,"[""DOID:1307""]",False
+204,"DIAGNOSIS|dementia, multi-infarct",DIAGNOSIS,diagnosis,"dementia, multi-infarct","dementia, multi-infarct",1,"[""MeSH:D015161""]",False
+205,DIAGNOSIS|dental caries,DIAGNOSIS,diagnosis,dental caries,dental caries,1,"[""DOID:216""]",False
+206,DIAGNOSIS|dermatomyositis,DIAGNOSIS,diagnosis,dermatomyositis,dermatomyositis,1,"[""DOID:10223""]",False
+207,DIAGNOSIS|diabetes,DIAGNOSIS,diagnosis,diabetes,diabetes,115,"[""iDISK:DC0478613""]",False
+208,DIAGNOSIS|diabetes insipidus,DIAGNOSIS,diagnosis,diabetes insipidus,diabetes insipidus,2,"[""DOID:9409""]",False
+209,DIAGNOSIS|diabetes mellitus,DIAGNOSIS,diagnosis,diabetes mellitus,diabetes mellitus,199,"[""DOID:9351""]",False
+210,"DIAGNOSIS|diabetes mellitus, insulin-dependent, 2",DIAGNOSIS,diagnosis,"diabetes mellitus, insulin-dependent, 2","diabetes mellitus, insulin-dependent, 2",1,"[""MeSH:C565100""]",False
+211,DIAGNOSIS|diabetic ketoacidosis,DIAGNOSIS,diagnosis,diabetic ketoacidosis,diabetic ketoacidosis,34,"[""DOID:1837""]",False
+212,DIAGNOSIS|diabetic nephropathy,DIAGNOSIS,diagnosis,diabetic nephropathy,diabetic nephropathy,2,"[""KEGG:H01456""]",False
+213,DIAGNOSIS|diabetic neuropathy,DIAGNOSIS,diagnosis,diabetic neuropathy,diabetic neuropathy,4,"[""DOID:9743""]",False
+214,DIAGNOSIS|diabetic retinopathy,DIAGNOSIS,diagnosis,diabetic retinopathy,diabetic retinopathy,4,"[""DOID:8947""]",False
+215,DIAGNOSIS|diarrhea,DIAGNOSIS,diagnosis,diarrhea,diarrhea,20,"[""DOID:13250""]",False
+216,DIAGNOSIS|diastolic heart failure,DIAGNOSIS,diagnosis,diastolic heart failure,diastolic heart failure,142,"[""DOID:9775""]",False
+217,DIAGNOSIS|dilated cardiomyopathy,DIAGNOSIS,diagnosis,dilated cardiomyopathy,dilated cardiomyopathy,29,"[""DOID:12930"", ""KEGG:H00294""]",False
+218,DIAGNOSIS|disease,DIAGNOSIS,diagnosis,disease,disease,2,"[""DOID:4""]",False
+219,DIAGNOSIS|diverticulitis,DIAGNOSIS,diagnosis,diverticulitis,diverticulitis,12,"[""DOID:7475""]",False
+220,DIAGNOSIS|down syndrome,DIAGNOSIS,diagnosis,down syndrome,down syndrome,2,"[""DOID:14250""]",False
+221,DIAGNOSIS|dressler's syndrome,DIAGNOSIS,diagnosis,dressler's syndrome,dressler's syndrome,1,"[""DOID:10507""]",False
+222,DIAGNOSIS|duchenne muscular dystrophy,DIAGNOSIS,diagnosis,duchenne muscular dystrophy,duchenne muscular dystrophy,1,"[""DOID:11723""]",False
+223,DIAGNOSIS|duodenal ulcer,DIAGNOSIS,diagnosis,duodenal ulcer,duodenal ulcer,8,"[""DOID:1724""]",False
+224,DIAGNOSIS|duodenitis,DIAGNOSIS,diagnosis,duodenitis,duodenitis,1,"[""DOID:8643""]",False
+225,DIAGNOSIS|dwarfism,DIAGNOSIS,diagnosis,dwarfism,dwarfism,1,"[""PharmGKB:PA443949""]",False
+226,DIAGNOSIS|dyspepsia,DIAGNOSIS,diagnosis,dyspepsia,dyspepsia,1,"[""PharmGKB:PA443965""]",False
+227,DIAGNOSIS|dyspnea,DIAGNOSIS,diagnosis,dyspnea,dyspnea,4,"[""PharmGKB:PA443967""]",False
+228,DIAGNOSIS|ebstein anomaly,DIAGNOSIS,diagnosis,ebstein anomaly,ebstein anomaly,1,"[""DOID:14289""]",False
+229,DIAGNOSIS|eczema,DIAGNOSIS,diagnosis,eczema,eczema,2,"[""PharmGKB:PA443993""]",False
+230,"DIAGNOSIS|embolism, air",DIAGNOSIS,diagnosis,"embolism, air","embolism, air",1,"[""PharmGKB:PA444006""]",False
+231,DIAGNOSIS|emphysema,DIAGNOSIS,diagnosis,emphysema,emphysema,9,"[""PharmGKB:PA444010""]",False
+232,DIAGNOSIS|empyema,DIAGNOSIS,diagnosis,empyema,empyema,2,"[""MeSH:D004653""]",False
+233,DIAGNOSIS|end stage liver disease,DIAGNOSIS,diagnosis,end stage liver disease,end stage liver disease,5,"[""MeSH:D058625""]",False
+234,DIAGNOSIS|end stage renal disease,DIAGNOSIS,diagnosis,end stage renal disease,end stage renal disease,109,"[""DOID:783""]",False
+235,DIAGNOSIS|endocarditis,DIAGNOSIS,diagnosis,endocarditis,endocarditis,14,"[""DOID:10314""]",False
+236,DIAGNOSIS|endometrial cancer,DIAGNOSIS,diagnosis,endometrial cancer,endometrial cancer,2,"[""DOID:1380""]",False
+237,DIAGNOSIS|enteritis,DIAGNOSIS,diagnosis,enteritis,enteritis,2,"[""PharmGKB:PA166048917""]",False
+238,DIAGNOSIS|eosinophilic pneumonia,DIAGNOSIS,diagnosis,eosinophilic pneumonia,eosinophilic pneumonia,1,"[""DOID:5870""]",False
+239,DIAGNOSIS|epidural abscess,DIAGNOSIS,diagnosis,epidural abscess,epidural abscess,2,"[""DOID:11387""]",False
+240,DIAGNOSIS|epilepsy,DIAGNOSIS,diagnosis,epilepsy,epilepsy,3,"[""DOID:1826""]",False
+241,DIAGNOSIS|epistaxis,DIAGNOSIS,diagnosis,epistaxis,epistaxis,9,"[""PharmGKB:PA444075""]",False
+242,DIAGNOSIS|esophageal cancer,DIAGNOSIS,diagnosis,esophageal cancer,esophageal cancer,1,"[""DOID:5041""]",False
+243,DIAGNOSIS|esophagitis,DIAGNOSIS,diagnosis,esophagitis,esophagitis,9,"[""DOID:11963""]",False
+244,DIAGNOSIS|essential thrombocythemia,DIAGNOSIS,diagnosis,essential thrombocythemia,essential thrombocythemia,2,"[""DOID:2224""]",False
+245,DIAGNOSIS|exacerbation of asthma,DIAGNOSIS,diagnosis,exacerbation of asthma,exacerbation of asthma,9,"[""PharmGKB:PA166179129""]",False
+246,DIAGNOSIS|factor viii deficiency,DIAGNOSIS,diagnosis,factor viii deficiency,factor viii deficiency,1,"[""DOID:12134""]",False
+247,DIAGNOSIS|failure to thrive,DIAGNOSIS,diagnosis,failure to thrive,failure to thrive,4,"[""PharmGKB:PA444142""]",False
+248,DIAGNOSIS|fatty liver disease,DIAGNOSIS,diagnosis,fatty liver disease,fatty liver disease,2,"[""DOID:9452""]",False
+249,DIAGNOSIS|febrile neutropenia,DIAGNOSIS,diagnosis,febrile neutropenia,febrile neutropenia,1,"[""PharmGKB:PA166170245""]",False
+250,DIAGNOSIS|fever,DIAGNOSIS,diagnosis,fever,fever,7,"[""PharmGKB:PA444178""]",False
+251,DIAGNOSIS|fever of unknown origin,DIAGNOSIS,diagnosis,fever of unknown origin,fever of unknown origin,4,"[""MeSH:D005335""]",False
+252,DIAGNOSIS|fibromyalgia,DIAGNOSIS,diagnosis,fibromyalgia,fibromyalgia,6,"[""DOID:631""]",False
+253,DIAGNOSIS|first-degree atrioventricular block,DIAGNOSIS,diagnosis,first-degree atrioventricular block,first-degree atrioventricular block,2,"[""DOID:0050821""]",False
+254,DIAGNOSIS|follicular lymphoma,DIAGNOSIS,diagnosis,follicular lymphoma,follicular lymphoma,1,"[""DOID:0050873""]",False
+255,DIAGNOSIS|foot ulcer,DIAGNOSIS,diagnosis,foot ulcer,foot ulcer,1,"[""PharmGKB:PA166048873""]",False
+256,DIAGNOSIS|fournier gangrene,DIAGNOSIS,diagnosis,fournier gangrene,fournier gangrene,2,"[""iDISK:DC0480629""]",False
+257,"DIAGNOSIS|fractures, compression",DIAGNOSIS,diagnosis,"fractures, compression","fractures, compression",1,"[""MeSH:D050815""]",False
+258,DIAGNOSIS|fungemia,DIAGNOSIS,diagnosis,fungemia,fungemia,4,"[""PharmGKB:PA166048893""]",False
+259,DIAGNOSIS|gastric ulcer,DIAGNOSIS,diagnosis,gastric ulcer,gastric ulcer,7,"[""DOID:10808""]",False
+260,DIAGNOSIS|gastritis,DIAGNOSIS,diagnosis,gastritis,gastritis,16,"[""DOID:4029""]",False
+261,DIAGNOSIS|gastroenteritis,DIAGNOSIS,diagnosis,gastroenteritis,gastroenteritis,4,"[""DOID:2326""]",False
+262,DIAGNOSIS|gastroesophageal reflux disease,DIAGNOSIS,diagnosis,gastroesophageal reflux disease,gastroesophageal reflux disease,52,"[""DOID:8534""]",False
+263,DIAGNOSIS|gastrointestinal hemorrhage,DIAGNOSIS,diagnosis,gastrointestinal hemorrhage,gastrointestinal hemorrhage,1,"[""PharmGKB:PA444418""]",False
+264,DIAGNOSIS|gastroparesis,DIAGNOSIS,diagnosis,gastroparesis,gastroparesis,18,"[""DOID:11914""]",False
+265,DIAGNOSIS|glaucoma,DIAGNOSIS,diagnosis,glaucoma,glaucoma,21,"[""DOID:1686""]",False
+266,DIAGNOSIS|glomerulonephritis,DIAGNOSIS,diagnosis,glomerulonephritis,glomerulonephritis,1,"[""DOID:2921""]",False
+267,DIAGNOSIS|glucose intolerance,DIAGNOSIS,diagnosis,glucose intolerance,glucose intolerance,2,"[""DOID:10603""]",False
+268,DIAGNOSIS|gout,DIAGNOSIS,diagnosis,gout,gout,114,"[""DOID:13189""]",False
+269,DIAGNOSIS|graves' disease,DIAGNOSIS,diagnosis,graves' disease,graves' disease,2,"[""DOID:12361""]",False
+270,DIAGNOSIS|hallucinations,DIAGNOSIS,diagnosis,hallucinations,hallucinations,2,"[""PharmGKB:PA444339""]",False
+271,DIAGNOSIS|hashimoto thyroiditis,DIAGNOSIS,diagnosis,hashimoto thyroiditis,hashimoto thyroiditis,1,"[""KEGG:H00081""]",False
+272,DIAGNOSIS|head and neck squamous cell carcinoma,DIAGNOSIS,diagnosis,head and neck squamous cell carcinoma,head and neck squamous cell carcinoma,1,"[""DOID:5520""]",False
+273,DIAGNOSIS|headache,DIAGNOSIS,diagnosis,headache,headache,2,"[""PharmGKB:PA444354""]",False
+274,DIAGNOSIS|hearing loss,DIAGNOSIS,diagnosis,hearing loss,hearing loss,1,"[""MeSH:D034381""]",False
+275,DIAGNOSIS|heart block,DIAGNOSIS,diagnosis,heart block,heart block,3,"[""PharmGKB:PA444366""]",False
+276,DIAGNOSIS|hemangioma of liver,DIAGNOSIS,diagnosis,hemangioma of liver,hemangioma of liver,1,"[""DOID:271""]",False
+277,DIAGNOSIS|hematemesis,DIAGNOSIS,diagnosis,hematemesis,hematemesis,3,"[""PharmGKB:PA444392""]",False
+278,"DIAGNOSIS|hematoma, subdural",DIAGNOSIS,diagnosis,"hematoma, subdural","hematoma, subdural",10,"[""PharmGKB:PA444398""]",False
+279,"DIAGNOSIS|hematoma, subdural, chronic",DIAGNOSIS,diagnosis,"hematoma, subdural, chronic","hematoma, subdural, chronic",2,"[""MeSH:D020200""]",False
+280,DIAGNOSIS|hematuria,DIAGNOSIS,diagnosis,hematuria,hematuria,19,"[""PharmGKB:PA444400""]",False
+281,DIAGNOSIS|hemiplegia,DIAGNOSIS,diagnosis,hemiplegia,hemiplegia,1,"[""DOID:10969""]",False
+282,DIAGNOSIS|hemolysis,DIAGNOSIS,diagnosis,hemolysis,hemolysis,1,"[""PharmGKB:PA444411""]",False
+283,DIAGNOSIS|hemolytic anemia,DIAGNOSIS,diagnosis,hemolytic anemia,hemolytic anemia,2,"[""DOID:583""]",False
+284,DIAGNOSIS|hemoptysis,DIAGNOSIS,diagnosis,hemoptysis,hemoptysis,11,"[""PharmGKB:PA444416""]",False
+285,DIAGNOSIS|hemorrhoid,DIAGNOSIS,diagnosis,hemorrhoid,hemorrhoid,2,"[""DOID:9746""]",False
+286,DIAGNOSIS|hemothorax,DIAGNOSIS,diagnosis,hemothorax,hemothorax,3,"[""PharmGKB:PA444431""]",False
+287,DIAGNOSIS|heparin-induced thrombocytopenia,DIAGNOSIS,diagnosis,heparin-induced thrombocytopenia,heparin-induced thrombocytopenia,13,"[""PharmGKB:PA447264""]",False
+288,DIAGNOSIS|hepatic encephalopathy,DIAGNOSIS,diagnosis,hepatic encephalopathy,hepatic encephalopathy,11,"[""DOID:13413""]",False
+289,DIAGNOSIS|hepatitis,DIAGNOSIS,diagnosis,hepatitis,hepatitis,2,"[""DOID:2237"", ""PharmGKB:PA444435""]",False
+290,DIAGNOSIS|hepatitis b,DIAGNOSIS,diagnosis,hepatitis b,hepatitis b,7,"[""DOID:2043""]",False
+291,DIAGNOSIS|hepatitis c,DIAGNOSIS,diagnosis,hepatitis c,hepatitis c,36,"[""DOID:1883""]",False
+292,"DIAGNOSIS|hepatitis c, chronic",DIAGNOSIS,diagnosis,"hepatitis c, chronic","hepatitis c, chronic",5,"[""PharmGKB:PA446863""]",False
+293,DIAGNOSIS|hepatomegaly,DIAGNOSIS,diagnosis,hepatomegaly,hepatomegaly,2,"[""PharmGKB:PA444448""]",False
+294,"DIAGNOSIS|hernia, ventral",DIAGNOSIS,diagnosis,"hernia, ventral","hernia, ventral",3,"[""PharmGKB:PA444459""]",False
+295,DIAGNOSIS|herpes zoster,DIAGNOSIS,diagnosis,herpes zoster,herpes zoster,2,"[""DOID:8536""]",False
+296,DIAGNOSIS|hip fractures,DIAGNOSIS,diagnosis,hip fractures,hip fractures,3,"[""PharmGKB:PA444476""]",False
+297,DIAGNOSIS|hiv infection,DIAGNOSIS,diagnosis,hiv infection,hiv infection,3,"[""KEGG:H01563""]",False
+298,DIAGNOSIS|hodgkin's lymphoma,DIAGNOSIS,diagnosis,hodgkin's lymphoma,hodgkin's lymphoma,7,"[""DOID:8567""]",False
+299,DIAGNOSIS|hydronephrosis,DIAGNOSIS,diagnosis,hydronephrosis,hydronephrosis,1,"[""DOID:11111""]",False
+300,DIAGNOSIS|hydrops of gallbladder,DIAGNOSIS,diagnosis,hydrops of gallbladder,hydrops of gallbladder,1,"[""DOID:9717""]",False
+301,DIAGNOSIS|hypercalcemia,DIAGNOSIS,diagnosis,hypercalcemia,hypercalcemia,12,"[""DOID:12678""]",False
+302,DIAGNOSIS|hypercapnia,DIAGNOSIS,diagnosis,hypercapnia,hypercapnia,1,"[""PharmGKB:PA166048891""]",False
+303,DIAGNOSIS|hyperglycemia,DIAGNOSIS,diagnosis,hyperglycemia,hyperglycemia,18,"[""DOID:4195""]",False
+304,DIAGNOSIS|hyperkalemia,DIAGNOSIS,diagnosis,hyperkalemia,hyperkalemia,41,"[""PharmGKB:PA444526""]",False
+305,DIAGNOSIS|hypernatremia,DIAGNOSIS,diagnosis,hypernatremia,hypernatremia,33,"[""PharmGKB:PA444534""]",False
+306,DIAGNOSIS|hyperparathyroidism,DIAGNOSIS,diagnosis,hyperparathyroidism,hyperparathyroidism,12,"[""DOID:13543""]",False
+307,DIAGNOSIS|hyperphosphatemia,DIAGNOSIS,diagnosis,hyperphosphatemia,hyperphosphatemia,1,"[""DOID:0050459""]",False
+308,DIAGNOSIS|hypertension,DIAGNOSIS,diagnosis,hypertension,hypertension,910,"[""DOID:10763""]",False
+309,DIAGNOSIS|hypertensive encephalopathy,DIAGNOSIS,diagnosis,hypertensive encephalopathy,hypertensive encephalopathy,1,"[""DOID:9427""]",False
+310,DIAGNOSIS|hyperthyroidism,DIAGNOSIS,diagnosis,hyperthyroidism,hyperthyroidism,7,"[""DOID:7998""]",False
+311,DIAGNOSIS|hypertrophic cardiomyopathy,DIAGNOSIS,diagnosis,hypertrophic cardiomyopathy,hypertrophic cardiomyopathy,7,"[""DOID:11984""]",False
+312,"DIAGNOSIS|hypertrophy, benign prostatic",DIAGNOSIS,diagnosis,"hypertrophy, benign prostatic","hypertrophy, benign prostatic",30,"[""iDISK:DC0481328""]",False
+313,"DIAGNOSIS|hypertrophy, left ventricular",DIAGNOSIS,diagnosis,"hypertrophy, left ventricular","hypertrophy, left ventricular",3,"[""PharmGKB:PA446479""]",False
+314,DIAGNOSIS|hyperuricemia,DIAGNOSIS,diagnosis,hyperuricemia,hyperuricemia,2,"[""DOID:1920""]",False
+315,DIAGNOSIS|hypoalbuminaemia,DIAGNOSIS,diagnosis,hypoalbuminaemia,hypoalbuminaemia,4,"[""PharmGKB:PA165108661""]",False
+316,DIAGNOSIS|hypocalcemia,DIAGNOSIS,diagnosis,hypocalcemia,hypocalcemia,3,"[""PharmGKB:PA444568""]",False
+317,DIAGNOSIS|hypogammaglobulinemias,DIAGNOSIS,diagnosis,hypogammaglobulinemias,hypogammaglobulinemias,1,"[""iDISK:DC0479531""]",False
+318,DIAGNOSIS|hypoglycemia,DIAGNOSIS,diagnosis,hypoglycemia,hypoglycemia,28,"[""DOID:9993""]",False
+319,DIAGNOSIS|hypoglycemic coma,DIAGNOSIS,diagnosis,hypoglycemic coma,hypoglycemic coma,1,"[""DOID:1607""]",False
+320,DIAGNOSIS|hypokalemia,DIAGNOSIS,diagnosis,hypokalemia,hypokalemia,10,"[""DOID:4500"", ""PharmGKB:PA444573""]",False
+321,DIAGNOSIS|hypomagnesemia,DIAGNOSIS,diagnosis,hypomagnesemia,hypomagnesemia,3,"[""KEGG:H01210""]",False
+322,DIAGNOSIS|hyponatremia,DIAGNOSIS,diagnosis,hyponatremia,hyponatremia,40,"[""PharmGKB:PA444575""]",False
+323,DIAGNOSIS|hypoparathyroidism,DIAGNOSIS,diagnosis,hypoparathyroidism,hypoparathyroidism,4,"[""DOID:11199""]",False
+324,DIAGNOSIS|hypophosphatemia,DIAGNOSIS,diagnosis,hypophosphatemia,hypophosphatemia,3,"[""DOID:0050336""]",False
+325,DIAGNOSIS|hypotension,DIAGNOSIS,diagnosis,hypotension,hypotension,112,"[""PharmGKB:PA444584""]",False
+326,"DIAGNOSIS|hypotension, orthostatic",DIAGNOSIS,diagnosis,"hypotension, orthostatic","hypotension, orthostatic",8,"[""MeSH:D007024""]",False
+327,DIAGNOSIS|hypothermia,DIAGNOSIS,diagnosis,hypothermia,hypothermia,6,"[""PharmGKB:PA444588""]",False
+328,DIAGNOSIS|hypothyroidism,DIAGNOSIS,diagnosis,hypothyroidism,hypothyroidism,204,"[""DOID:1459""]",False
+329,DIAGNOSIS|ichthyosis,DIAGNOSIS,diagnosis,ichthyosis,ichthyosis,1,"[""DOID:1697"", ""iDISK:DC0478704""]",False
+330,DIAGNOSIS|idiopathic dilation cardiomyopathy,DIAGNOSIS,diagnosis,idiopathic dilation cardiomyopathy,idiopathic dilation cardiomyopathy,5,"[""MeSH:C536277""]",False
+331,DIAGNOSIS|idiopathic pulmonary fibrosis,DIAGNOSIS,diagnosis,idiopathic pulmonary fibrosis,idiopathic pulmonary fibrosis,1,"[""DOID:0050156"", ""KEGG:H01299""]",False
+332,DIAGNOSIS|ileus,DIAGNOSIS,diagnosis,ileus,ileus,4,"[""DOID:8440""]",False
+333,DIAGNOSIS|inclusion body myositis,DIAGNOSIS,diagnosis,inclusion body myositis,inclusion body myositis,1,"[""DOID:3429""]",False
+334,DIAGNOSIS|infection,DIAGNOSIS,diagnosis,infection,infection,1,"[""PharmGKB:PA444614""]",False
+335,"DIAGNOSIS|infection, clostridium difficile",DIAGNOSIS,diagnosis,"infection, clostridium difficile","infection, clostridium difficile",9,"[""iDISK:DC0479586""]",False
+336,DIAGNOSIS|infective endocarditis,DIAGNOSIS,diagnosis,infective endocarditis,infective endocarditis,1,"[""DOID:0060000""]",False
+337,DIAGNOSIS|inferior myocardial infarction,DIAGNOSIS,diagnosis,inferior myocardial infarction,inferior myocardial infarction,2,"[""DOID:5850""]",False
+338,DIAGNOSIS|inferolateral myocardial infarct,DIAGNOSIS,diagnosis,inferolateral myocardial infarct,inferolateral myocardial infarct,1,"[""DOID:5852""]",False
+339,DIAGNOSIS|influenza,DIAGNOSIS,diagnosis,influenza,influenza,6,"[""DOID:8469""]",False
+340,DIAGNOSIS|insomnia,DIAGNOSIS,diagnosis,insomnia,insomnia,2,"[""KEGG:H01609"", ""PharmGKB:PA166123307""]",False
+341,DIAGNOSIS|internal hemorrhoid,DIAGNOSIS,diagnosis,internal hemorrhoid,internal hemorrhoid,2,"[""DOID:9749""]",False
+342,DIAGNOSIS|interstitial lung disease,DIAGNOSIS,diagnosis,interstitial lung disease,interstitial lung disease,14,"[""DOID:3082""]",False
+343,DIAGNOSIS|intestinal obstruction,DIAGNOSIS,diagnosis,intestinal obstruction,intestinal obstruction,1,"[""DOID:8437""]",False
+344,DIAGNOSIS|intracranial aneurysm,DIAGNOSIS,diagnosis,intracranial aneurysm,intracranial aneurysm,1,"[""DOID:10941""]",False
+345,"DIAGNOSIS|intracranial hemorrhage, hypertensive",DIAGNOSIS,diagnosis,"intracranial hemorrhage, hypertensive","intracranial hemorrhage, hypertensive",1,"[""MeSH:D020299""]",False
+346,DIAGNOSIS|intracranial hemorrhages,DIAGNOSIS,diagnosis,intracranial hemorrhages,intracranial hemorrhages,2,"[""PharmGKB:PA446997""]",False
+347,DIAGNOSIS|intussusception,DIAGNOSIS,diagnosis,intussusception,intussusception,1,"[""DOID:8446""]",False
+348,DIAGNOSIS|invasive ductal carcinoma,DIAGNOSIS,diagnosis,invasive ductal carcinoma,invasive ductal carcinoma,1,"[""DOID:3008""]",False
+349,DIAGNOSIS|iron deficiency anemia,DIAGNOSIS,diagnosis,iron deficiency anemia,iron deficiency anemia,40,"[""DOID:11758""]",False
+350,DIAGNOSIS|irritable bowel syndrome,DIAGNOSIS,diagnosis,irritable bowel syndrome,irritable bowel syndrome,4,"[""DOID:9778""]",False
+351,DIAGNOSIS|ischemia,DIAGNOSIS,diagnosis,ischemia,ischemia,1,"[""DOID:326""]",False
+352,DIAGNOSIS|ischemic colitis,DIAGNOSIS,diagnosis,ischemic colitis,ischemic colitis,6,"[""DOID:0060181""]",False
+353,DIAGNOSIS|ischemic neuropathy,DIAGNOSIS,diagnosis,ischemic neuropathy,ischemic neuropathy,1,"[""DOID:1195""]",False
+354,DIAGNOSIS|kidney calculi,DIAGNOSIS,diagnosis,kidney calculi,kidney calculi,1,"[""PharmGKB:PA444680""]",False
+355,DIAGNOSIS|lactic acidosis,DIAGNOSIS,diagnosis,lactic acidosis,lactic acidosis,5,"[""DOID:3650""]",False
+356,DIAGNOSIS|lactose intolerance,DIAGNOSIS,diagnosis,lactose intolerance,lactose intolerance,1,"[""DOID:10604""]",False
+357,DIAGNOSIS|laryngeal carcinoma,DIAGNOSIS,diagnosis,laryngeal carcinoma,laryngeal carcinoma,1,"[""DOID:2600""]",False
+358,DIAGNOSIS|lateral myocardial infarction,DIAGNOSIS,diagnosis,lateral myocardial infarction,lateral myocardial infarction,1,"[""DOID:5853""]",False
+359,DIAGNOSIS|leg ulcer nos,DIAGNOSIS,diagnosis,leg ulcer nos,leg ulcer nos,3,"[""PharmGKB:PA165108417""]",False
+360,DIAGNOSIS|legionnaires' disease,DIAGNOSIS,diagnosis,legionnaires' disease,legionnaires' disease,1,"[""DOID:10457""]",False
+361,DIAGNOSIS|leukocytosis,DIAGNOSIS,diagnosis,leukocytosis,leukocytosis,11,"[""PharmGKB:PA444767""]",False
+362,DIAGNOSIS|leukopenia,DIAGNOSIS,diagnosis,leukopenia,leukopenia,2,"[""DOID:615""]",False
+363,DIAGNOSIS|lipodystrophy,DIAGNOSIS,diagnosis,lipodystrophy,lipodystrophy,1,"[""DOID:811""]",False
+364,DIAGNOSIS|liver abscess nos,DIAGNOSIS,diagnosis,liver abscess nos,liver abscess nos,1,"[""PharmGKB:PA165108665""]",False
+365,DIAGNOSIS|liver cirrhosis,DIAGNOSIS,diagnosis,liver cirrhosis,liver cirrhosis,2,"[""DOID:5082""]",False
+366,DIAGNOSIS|low back pain,DIAGNOSIS,diagnosis,low back pain,low back pain,6,"[""PharmGKB:PA446444""]",False
+367,DIAGNOSIS|lung adenocarcinoma,DIAGNOSIS,diagnosis,lung adenocarcinoma,lung adenocarcinoma,5,"[""DOID:3910""]",False
+368,DIAGNOSIS|lung cancer,DIAGNOSIS,diagnosis,lung cancer,lung cancer,5,"[""DOID:1324"", ""iDISK:DC0478575""]",False
+369,DIAGNOSIS|lung non-small cell carcinoma,DIAGNOSIS,diagnosis,lung non-small cell carcinoma,lung non-small cell carcinoma,4,"[""DOID:3908""]",False
+370,DIAGNOSIS|lung small cell carcinoma,DIAGNOSIS,diagnosis,lung small cell carcinoma,lung small cell carcinoma,1,"[""DOID:5409""]",False
+371,DIAGNOSIS|lymphadenopathy,DIAGNOSIS,diagnosis,lymphadenopathy,lymphadenopathy,1,"[""MeSH:D000072281""]",False
+372,DIAGNOSIS|lymphoma,DIAGNOSIS,diagnosis,lymphoma,lymphoma,1,"[""DOID:0060058""]",False
+373,"DIAGNOSIS|lymphoma, primary effusion",DIAGNOSIS,diagnosis,"lymphoma, primary effusion","lymphoma, primary effusion",2,"[""MeSH:D054685""]",False
+374,DIAGNOSIS|lymphoplasmacytic lymphoma,DIAGNOSIS,diagnosis,lymphoplasmacytic lymphoma,lymphoplasmacytic lymphoma,3,"[""DOID:0050747"", ""KEGG:H00011""]",False
+375,DIAGNOSIS|macrocytic anemia,DIAGNOSIS,diagnosis,macrocytic anemia,macrocytic anemia,2,"[""DOID:2361""]",False
+376,DIAGNOSIS|macular degeneration,DIAGNOSIS,diagnosis,macular degeneration,macular degeneration,4,"[""DOID:4448""]",False
+377,DIAGNOSIS|malaise,DIAGNOSIS,diagnosis,malaise,malaise,1,"[""PharmGKB:PA166123209""]",False
+378,DIAGNOSIS|malignant hypertension,DIAGNOSIS,diagnosis,malignant hypertension,malignant hypertension,14,"[""DOID:10824""]",False
+379,DIAGNOSIS|malnutrition nos,DIAGNOSIS,diagnosis,malnutrition nos,malnutrition nos,19,"[""PharmGKB:PA165108669""]",False
+380,DIAGNOSIS|melanoma,DIAGNOSIS,diagnosis,melanoma,melanoma,2,"[""DOID:1909""]",False
+381,DIAGNOSIS|meniere's disease,DIAGNOSIS,diagnosis,meniere's disease,meniere's disease,1,"[""DOID:9849""]",False
+382,DIAGNOSIS|meningioma,DIAGNOSIS,diagnosis,meningioma,meningioma,2,"[""DOID:3565""]",False
+383,DIAGNOSIS|meningitis,DIAGNOSIS,diagnosis,meningitis,meningitis,3,"[""DOID:9471""]",False
+384,DIAGNOSIS|mesenteric ischemia,DIAGNOSIS,diagnosis,mesenteric ischemia,mesenteric ischemia,3,"[""MeSH:D065666""]",False
+385,DIAGNOSIS|metabolic acidosis,DIAGNOSIS,diagnosis,metabolic acidosis,metabolic acidosis,5,"[""DOID:0050758""]",False
+386,DIAGNOSIS|microcytic anemia,DIAGNOSIS,diagnosis,microcytic anemia,microcytic anemia,3,"[""DOID:11252""]",False
+387,DIAGNOSIS|migraine,DIAGNOSIS,diagnosis,migraine,migraine,4,"[""DOID:6364""]",False
+388,DIAGNOSIS|mitral valve disease,DIAGNOSIS,diagnosis,mitral valve disease,mitral valve disease,2,"[""DOID:61""]",False
+389,DIAGNOSIS|mitral valve stenosis,DIAGNOSIS,diagnosis,mitral valve stenosis,mitral valve stenosis,2,"[""DOID:1754""]",False
+390,DIAGNOSIS|mood disorder,DIAGNOSIS,diagnosis,mood disorder,mood disorder,1,"[""DOID:3324""]",False
+391,DIAGNOSIS|morbid obesity,DIAGNOSIS,diagnosis,morbid obesity,morbid obesity,43,"[""DOID:11981""]",False
+392,DIAGNOSIS|multiple myeloma,DIAGNOSIS,diagnosis,multiple myeloma,multiple myeloma,9,"[""DOID:9538""]",False
+393,DIAGNOSIS|multiple pulmonary nodules,DIAGNOSIS,diagnosis,multiple pulmonary nodules,multiple pulmonary nodules,1,"[""MeSH:D055613""]",False
+394,DIAGNOSIS|multiple sclerosis,DIAGNOSIS,diagnosis,multiple sclerosis,multiple sclerosis,5,"[""DOID:2377""]",False
+395,DIAGNOSIS|munchausen's syndrome,DIAGNOSIS,diagnosis,munchausen's syndrome,munchausen's syndrome,1,"[""PharmGKB:PA165108196""]",False
+396,DIAGNOSIS|mycobacterium avium complex disease,DIAGNOSIS,diagnosis,mycobacterium avium complex disease,mycobacterium avium complex disease,1,"[""DOID:2755""]",False
+397,DIAGNOSIS|myelodysplastic syndrome,DIAGNOSIS,diagnosis,myelodysplastic syndrome,myelodysplastic syndrome,16,"[""DOID:0050908""]",False
+398,DIAGNOSIS|myelofibrosis,DIAGNOSIS,diagnosis,myelofibrosis,myelofibrosis,2,"[""DOID:4971""]",False
+399,DIAGNOSIS|myeloproliferative neoplasm,DIAGNOSIS,diagnosis,myeloproliferative neoplasm,myeloproliferative neoplasm,2,"[""DOID:2226""]",False
+400,DIAGNOSIS|myocardial infarction,DIAGNOSIS,diagnosis,myocardial infarction,myocardial infarction,45,"[""DOID:5844""]",False
+401,DIAGNOSIS|myocardial ischemia,DIAGNOSIS,diagnosis,myocardial ischemia,myocardial ischemia,1,"[""PharmGKB:PA446459""]",False
+402,DIAGNOSIS|myocarditis,DIAGNOSIS,diagnosis,myocarditis,myocarditis,2,"[""DOID:820""]",False
+403,DIAGNOSIS|myofascial pain syndrome,DIAGNOSIS,diagnosis,myofascial pain syndrome,myofascial pain syndrome,1,"[""DOID:431""]",False
+404,DIAGNOSIS|nausea,DIAGNOSIS,diagnosis,nausea,nausea,1,"[""PharmGKB:PA445048"", ""iDISK:DC0481860""]",False
+405,DIAGNOSIS|neck pain,DIAGNOSIS,diagnosis,neck pain,neck pain,1,"[""PharmGKB:PA446840""]",False
+406,DIAGNOSIS|necrotizing fasciitis,DIAGNOSIS,diagnosis,necrotizing fasciitis,necrotizing fasciitis,1,"[""DOID:9602""]",False
+407,DIAGNOSIS|nephrogenic systemic fibrosis,DIAGNOSIS,diagnosis,nephrogenic systemic fibrosis,nephrogenic systemic fibrosis,1,"[""PharmGKB:PA165108186""]",False
+408,DIAGNOSIS|nephrolithiasis,DIAGNOSIS,diagnosis,nephrolithiasis,nephrolithiasis,5,"[""DOID:585"", ""PharmGKB:PA162355520""]",False
+409,DIAGNOSIS|nephrotic syndrome,DIAGNOSIS,diagnosis,nephrotic syndrome,nephrotic syndrome,3,"[""DOID:1184""]",False
+410,DIAGNOSIS|neurogenic bladder,DIAGNOSIS,diagnosis,neurogenic bladder,neurogenic bladder,5,"[""DOID:12143""]",False
+411,DIAGNOSIS|neuropathy,DIAGNOSIS,diagnosis,neuropathy,neuropathy,7,"[""DOID:870""]",False
+412,DIAGNOSIS|neutropenia,DIAGNOSIS,diagnosis,neutropenia,neutropenia,2,"[""DOID:1227""]",False
+413,DIAGNOSIS|non-alcoholic steatohepatitis,DIAGNOSIS,diagnosis,non-alcoholic steatohepatitis,non-alcoholic steatohepatitis,2,"[""DOID:0080547""]",False
+414,DIAGNOSIS|non-hodgkin lymphoma,DIAGNOSIS,diagnosis,non-hodgkin lymphoma,non-hodgkin lymphoma,1,"[""DOID:0060060""]",False
+415,DIAGNOSIS|nonspecific interstitial pneumonia,DIAGNOSIS,diagnosis,nonspecific interstitial pneumonia,nonspecific interstitial pneumonia,1,"[""DOID:2801""]",False
+416,DIAGNOSIS|normocytic anemia,DIAGNOSIS,diagnosis,normocytic anemia,normocytic anemia,5,"[""DOID:720""]",False
+417,DIAGNOSIS|obesity,DIAGNOSIS,diagnosis,obesity,obesity,58,"[""DOID:9970""]",False
+418,DIAGNOSIS|obsolete chronic rejection of renal transplant,DIAGNOSIS,diagnosis,obsolete chronic rejection of renal transplant,obsolete chronic rejection of renal transplant,1,"[""DOID:2985""]",True
+419,DIAGNOSIS|obsolete cyst of thyroid,DIAGNOSIS,diagnosis,obsolete cyst of thyroid,obsolete cyst of thyroid,1,"[""DOID:11074""]",True
+420,DIAGNOSIS|obsolete cytomegalovirus colitis,DIAGNOSIS,diagnosis,obsolete cytomegalovirus colitis,obsolete cytomegalovirus colitis,1,"[""DOID:7814""]",True
+421,DIAGNOSIS|obsolete haemophilus influenzae pneumonia,DIAGNOSIS,diagnosis,obsolete haemophilus influenzae pneumonia,obsolete haemophilus influenzae pneumonia,1,"[""DOID:10527""]",True
+422,DIAGNOSIS|obsolete hypercholesterolemia,DIAGNOSIS,diagnosis,obsolete hypercholesterolemia,obsolete hypercholesterolemia,156,"[""DOID:2487""]",True
+423,DIAGNOSIS|obsolete malnutrition of mild degree,DIAGNOSIS,diagnosis,obsolete malnutrition of mild degree,obsolete malnutrition of mild degree,1,"[""DOID:14157""]",True
+424,DIAGNOSIS|obsolete malnutrition of moderate degree,DIAGNOSIS,diagnosis,obsolete malnutrition of moderate degree,obsolete malnutrition of moderate degree,2,"[""DOID:11955""]",True
+425,DIAGNOSIS|obsolete metastatic lung carcinoma,DIAGNOSIS,diagnosis,obsolete metastatic lung carcinoma,obsolete metastatic lung carcinoma,1,"[""DOID:4828""]",True
+426,DIAGNOSIS|obsolete metastatic renal cell carcinoma,DIAGNOSIS,diagnosis,obsolete metastatic renal cell carcinoma,obsolete metastatic renal cell carcinoma,1,"[""DOID:7486""]",True
+427,DIAGNOSIS|obsolete peripheral neuropathy,DIAGNOSIS,diagnosis,obsolete peripheral neuropathy,obsolete peripheral neuropathy,16,"[""DOID:0060053""]",True
+428,DIAGNOSIS|obsolete pneumococcal septicemia,DIAGNOSIS,diagnosis,obsolete pneumococcal septicemia,obsolete pneumococcal septicemia,1,"[""DOID:13643""]",True
+429,DIAGNOSIS|obsolete pseudomonal pneumonia,DIAGNOSIS,diagnosis,obsolete pseudomonal pneumonia,obsolete pseudomonal pneumonia,3,"[""DOID:14338""]",True
+430,DIAGNOSIS|obsolete pseudomonas urinary tract infectious disease,DIAGNOSIS,diagnosis,obsolete pseudomonas urinary tract infectious disease,obsolete pseudomonas urinary tract infectious disease,1,"[""DOID:0050400""]",True
+431,DIAGNOSIS|obsolete secondary cardiomyopathy,DIAGNOSIS,diagnosis,obsolete secondary cardiomyopathy,obsolete secondary cardiomyopathy,1,"[""DOID:12936""]",True
+432,DIAGNOSIS|obsolete streptococcal septicemia,DIAGNOSIS,diagnosis,obsolete streptococcal septicemia,obsolete streptococcal septicemia,1,"[""DOID:13644""]",True
+433,DIAGNOSIS|obsolete viral gastroenteritis,DIAGNOSIS,diagnosis,obsolete viral gastroenteritis,obsolete viral gastroenteritis,4,"[""DOID:1734""]",True
+434,DIAGNOSIS|obstructive sleep apnea,DIAGNOSIS,diagnosis,obstructive sleep apnea,obstructive sleep apnea,141,"[""DOID:0050848""]",False
+435,DIAGNOSIS|oliguria,DIAGNOSIS,diagnosis,oliguria,oliguria,2,"[""PharmGKB:PA445146""]",False
+436,DIAGNOSIS|oral squamous cell carcinoma,DIAGNOSIS,diagnosis,oral squamous cell carcinoma,oral squamous cell carcinoma,1,"[""DOID:0050866""]",False
+437,DIAGNOSIS|osteoarthritis,DIAGNOSIS,diagnosis,osteoarthritis,osteoarthritis,32,"[""DOID:8398"", ""PharmGKB:PA445174""]",False
+438,DIAGNOSIS|osteomyelitis,DIAGNOSIS,diagnosis,osteomyelitis,osteomyelitis,10,"[""DOID:1019""]",False
+439,DIAGNOSIS|osteopenia,DIAGNOSIS,diagnosis,osteopenia,osteopenia,9,"[""iDISK:DC0479919""]",False
+440,DIAGNOSIS|osteoporosis,DIAGNOSIS,diagnosis,osteoporosis,osteoporosis,41,"[""DOID:11476""]",False
+441,DIAGNOSIS|otitis externa,DIAGNOSIS,diagnosis,otitis externa,otitis externa,1,"[""DOID:9463""]",False
+442,DIAGNOSIS|otitis media,DIAGNOSIS,diagnosis,otitis media,otitis media,1,"[""DOID:10754"", ""iDISK:DC0479689""]",False
+443,DIAGNOSIS|ovarian cancer,DIAGNOSIS,diagnosis,ovarian cancer,ovarian cancer,2,"[""DOID:2394""]",False
+444,DIAGNOSIS|paget's disease nos,DIAGNOSIS,diagnosis,paget's disease nos,paget's disease nos,2,"[""PharmGKB:PA165108105""]",False
+445,DIAGNOSIS|pancreas transplant,DIAGNOSIS,diagnosis,pancreas transplant,pancreas transplant,1,"[""PharmGKB:PA166114459""]",False
+446,DIAGNOSIS|pancreatic adenocarcinoma,DIAGNOSIS,diagnosis,pancreatic adenocarcinoma,pancreatic adenocarcinoma,1,"[""DOID:4074""]",False
+447,DIAGNOSIS|pancreatic cancer,DIAGNOSIS,diagnosis,pancreatic cancer,pancreatic cancer,3,"[""DOID:1793""]",False
+448,DIAGNOSIS|pancreatic cyst,DIAGNOSIS,diagnosis,pancreatic cyst,pancreatic cyst,3,"[""MeSH:D010181""]",False
+449,DIAGNOSIS|pancreatic insufficiency,DIAGNOSIS,diagnosis,pancreatic insufficiency,pancreatic insufficiency,1,"[""iDISK:DC0481191""]",False
+450,DIAGNOSIS|pancreatitis,DIAGNOSIS,diagnosis,pancreatitis,pancreatitis,14,"[""DOID:4989""]",False
+451,DIAGNOSIS|pancytopenia,DIAGNOSIS,diagnosis,pancytopenia,pancytopenia,12,"[""DOID:12450""]",False
+452,DIAGNOSIS|panhypopituitarism,DIAGNOSIS,diagnosis,panhypopituitarism,panhypopituitarism,6,"[""DOID:9410""]",False
+453,DIAGNOSIS|panniculitis,DIAGNOSIS,diagnosis,panniculitis,panniculitis,1,"[""DOID:1526""]",False
+454,"DIAGNOSIS|paraganglioma, extra-adrenal",DIAGNOSIS,diagnosis,"paraganglioma, extra-adrenal","paraganglioma, extra-adrenal",1,"[""PharmGKB:PA445230""]",False
+455,DIAGNOSIS|parainfluenza infection,DIAGNOSIS,diagnosis,parainfluenza infection,parainfluenza infection,1,"[""KEGG:H00400""]",False
+456,DIAGNOSIS|paranoid schizophrenia,DIAGNOSIS,diagnosis,paranoid schizophrenia,paranoid schizophrenia,1,"[""DOID:1229""]",False
+457,DIAGNOSIS|paraplegia,DIAGNOSIS,diagnosis,paraplegia,paraplegia,2,"[""DOID:607""]",False
+458,DIAGNOSIS|parkinson's disease,DIAGNOSIS,diagnosis,parkinson's disease,parkinson's disease,19,"[""DOID:14330""]",False
+459,DIAGNOSIS|patent foramen ovale,DIAGNOSIS,diagnosis,patent foramen ovale,patent foramen ovale,2,"[""DOID:13620""]",False
+460,DIAGNOSIS|pelvic organ prolapse,DIAGNOSIS,diagnosis,pelvic organ prolapse,pelvic organ prolapse,1,"[""MeSH:D056887""]",False
+461,DIAGNOSIS|peptic ulcer disease,DIAGNOSIS,diagnosis,peptic ulcer disease,peptic ulcer disease,13,"[""DOID:750""]",False
+462,DIAGNOSIS|pericardial effusion,DIAGNOSIS,diagnosis,pericardial effusion,pericardial effusion,22,"[""DOID:118""]",False
+463,DIAGNOSIS|pericarditis,DIAGNOSIS,diagnosis,pericarditis,pericarditis,7,"[""DOID:1787""]",False
+464,DIAGNOSIS|peripheral artery disease,DIAGNOSIS,diagnosis,peripheral artery disease,peripheral artery disease,7,"[""DOID:0050830""]",False
+465,DIAGNOSIS|peripheral vascular disease,DIAGNOSIS,diagnosis,peripheral vascular disease,peripheral vascular disease,121,"[""DOID:341""]",False
+466,DIAGNOSIS|peritonitis,DIAGNOSIS,diagnosis,peritonitis,peritonitis,5,"[""DOID:8283"", ""PharmGKB:PA445305""]",False
+467,DIAGNOSIS|pernicious anemia,DIAGNOSIS,diagnosis,pernicious anemia,pernicious anemia,5,"[""DOID:13381""]",False
+468,DIAGNOSIS|persistent vegetative state,DIAGNOSIS,diagnosis,persistent vegetative state,persistent vegetative state,1,"[""PharmGKB:PA165108612""]",False
+469,DIAGNOSIS|plantar fasciitis,DIAGNOSIS,diagnosis,plantar fasciitis,plantar fasciitis,1,"[""DOID:9600""]",False
+470,DIAGNOSIS|pleural effusion,DIAGNOSIS,diagnosis,pleural effusion,pleural effusion,23,"[""PharmGKB:PA445344""]",False
+471,DIAGNOSIS|pneumonia,DIAGNOSIS,diagnosis,pneumonia,pneumonia,255,"[""DOID:552""]",False
+472,"DIAGNOSIS|pneumonia, pneumococcal",DIAGNOSIS,diagnosis,"pneumonia, pneumococcal","pneumonia, pneumococcal",2,"[""PharmGKB:PA166048849""]",False
+473,DIAGNOSIS|pneumonitis,DIAGNOSIS,diagnosis,pneumonitis,pneumonitis,3,"[""PharmGKB:PA166124223""]",False
+474,DIAGNOSIS|pneumothorax,DIAGNOSIS,diagnosis,pneumothorax,pneumothorax,6,"[""DOID:1673"", ""KEGG:H01110""]",False
+475,DIAGNOSIS|polycystic liver disease,DIAGNOSIS,diagnosis,polycystic liver disease,polycystic liver disease,1,"[""DOID:0050770""]",False
+476,DIAGNOSIS|polycythemia,DIAGNOSIS,diagnosis,polycythemia,polycythemia,5,"[""DOID:8432""]",False
+477,DIAGNOSIS|polymyalgia rheumatica,DIAGNOSIS,diagnosis,polymyalgia rheumatica,polymyalgia rheumatica,8,"[""DOID:853""]",False
+478,DIAGNOSIS|polyneuropathy,DIAGNOSIS,diagnosis,polyneuropathy,polyneuropathy,1,"[""DOID:1389""]",False
+479,DIAGNOSIS|portal hypertension,DIAGNOSIS,diagnosis,portal hypertension,portal hypertension,2,"[""DOID:10762""]",False
+480,DIAGNOSIS|portal vein thrombosis,DIAGNOSIS,diagnosis,portal vein thrombosis,portal vein thrombosis,2,"[""DOID:11695""]",False
+481,DIAGNOSIS|post-traumatic stress disorder,DIAGNOSIS,diagnosis,post-traumatic stress disorder,post-traumatic stress disorder,3,"[""DOID:2055""]",False
+482,DIAGNOSIS|postoperative hemorrhage,DIAGNOSIS,diagnosis,postoperative hemorrhage,postoperative hemorrhage,1,"[""PharmGKB:PA446805""]",False
+483,DIAGNOSIS|postoperative ileus,DIAGNOSIS,diagnosis,postoperative ileus,postoperative ileus,3,"[""iDISK:DC0480037""]",False
+484,DIAGNOSIS|pre-eclampsia,DIAGNOSIS,diagnosis,pre-eclampsia,pre-eclampsia,1,"[""DOID:10591""]",False
+485,DIAGNOSIS|primary biliary cirrhosis,DIAGNOSIS,diagnosis,primary biliary cirrhosis,primary biliary cirrhosis,1,"[""KEGG:H01467""]",False
+486,DIAGNOSIS|primary central nervous system lymphoma,DIAGNOSIS,diagnosis,primary central nervous system lymphoma,primary central nervous system lymphoma,1,"[""KEGG:H02424""]",False
+487,DIAGNOSIS|primary hyperparathyroidism,DIAGNOSIS,diagnosis,primary hyperparathyroidism,primary hyperparathyroidism,3,"[""DOID:11202""]",False
+488,DIAGNOSIS|primary mediastinal b-cell lymphoma,DIAGNOSIS,diagnosis,primary mediastinal b-cell lymphoma,primary mediastinal b-cell lymphoma,1,"[""DOID:0080210""]",False
+489,DIAGNOSIS|proctitis,DIAGNOSIS,diagnosis,proctitis,proctitis,2,"[""DOID:3127""]",False
+490,DIAGNOSIS|prolactinoma,DIAGNOSIS,diagnosis,prolactinoma,prolactinoma,1,"[""DOID:5394""]",False
+491,DIAGNOSIS|prostate cancer,DIAGNOSIS,diagnosis,prostate cancer,prostate cancer,21,"[""DOID:10283"", ""KEGG:H00024""]",False
+492,"DIAGNOSIS|prostatic hyperplasia, benign",DIAGNOSIS,diagnosis,"prostatic hyperplasia, benign","prostatic hyperplasia, benign",4,"[""iDISK:DC0478839""]",False
+493,DIAGNOSIS|prostatism,DIAGNOSIS,diagnosis,prostatism,prostatism,1,"[""MeSH:D053448""]",False
+494,DIAGNOSIS|prostatitis,DIAGNOSIS,diagnosis,prostatitis,prostatitis,2,"[""DOID:14654""]",False
+495,DIAGNOSIS|protein s deficiency,DIAGNOSIS,diagnosis,protein s deficiency,protein s deficiency,1,"[""DOID:2451""]",False
+496,DIAGNOSIS|pruritus,DIAGNOSIS,diagnosis,pruritus,pruritus,1,"[""PharmGKB:PA445437""]",False
+497,DIAGNOSIS|psoas abscess,DIAGNOSIS,diagnosis,psoas abscess,psoas abscess,1,"[""MeSH:D016659""]",False
+498,DIAGNOSIS|psoriasis,DIAGNOSIS,diagnosis,psoriasis,psoriasis,5,"[""DOID:8893""]",False
+499,DIAGNOSIS|psoriatic arthritis,DIAGNOSIS,diagnosis,psoriatic arthritis,psoriatic arthritis,4,"[""DOID:9008""]",False
+500,DIAGNOSIS|pulmonary arterial hypertension,DIAGNOSIS,diagnosis,pulmonary arterial hypertension,pulmonary arterial hypertension,9,"[""KEGG:H01621""]",False
+501,DIAGNOSIS|pulmonary edema,DIAGNOSIS,diagnosis,pulmonary edema,pulmonary edema,50,"[""DOID:11396""]",False
+502,"DIAGNOSIS|pulmonary edema, postoperative",DIAGNOSIS,diagnosis,"pulmonary edema, postoperative","pulmonary edema, postoperative",2,"[""iDISK:DC0480831""]",False
+503,DIAGNOSIS|pulmonary embolism,DIAGNOSIS,diagnosis,pulmonary embolism,pulmonary embolism,17,"[""DOID:9477""]",False
+504,DIAGNOSIS|pulmonary fibrosis,DIAGNOSIS,diagnosis,pulmonary fibrosis,pulmonary fibrosis,9,"[""DOID:3770""]",False
+505,DIAGNOSIS|pulmonary hypertension,DIAGNOSIS,diagnosis,pulmonary hypertension,pulmonary hypertension,122,"[""DOID:6432""]",False
+506,DIAGNOSIS|pulmonary sarcoidosis,DIAGNOSIS,diagnosis,pulmonary sarcoidosis,pulmonary sarcoidosis,3,"[""DOID:13406""]",False
+507,DIAGNOSIS|pyelonephritis,DIAGNOSIS,diagnosis,pyelonephritis,pyelonephritis,1,"[""DOID:11400""]",False
+508,DIAGNOSIS|quadriplegia,DIAGNOSIS,diagnosis,quadriplegia,quadriplegia,1,"[""DOID:12835""]",False
+509,DIAGNOSIS|raynaud disease,DIAGNOSIS,diagnosis,raynaud disease,raynaud disease,1,"[""DOID:10300""]",False
+510,DIAGNOSIS|raynaud phenomenon,DIAGNOSIS,diagnosis,raynaud phenomenon,raynaud phenomenon,1,"[""iDISK:DC0478476""]",False
+511,DIAGNOSIS|rectal prolapse,DIAGNOSIS,diagnosis,rectal prolapse,rectal prolapse,2,"[""DOID:9307""]",False
+512,DIAGNOSIS|rectum adenocarcinoma,DIAGNOSIS,diagnosis,rectum adenocarcinoma,rectum adenocarcinoma,1,"[""DOID:1996""]",False
+513,DIAGNOSIS|rectum cancer,DIAGNOSIS,diagnosis,rectum cancer,rectum cancer,2,"[""DOID:1993""]",False
+514,DIAGNOSIS|reflex sympathetic dystrophy,DIAGNOSIS,diagnosis,reflex sympathetic dystrophy,reflex sympathetic dystrophy,3,"[""DOID:1811""]",False
+515,DIAGNOSIS|renal cell carcinoma,DIAGNOSIS,diagnosis,renal cell carcinoma,renal cell carcinoma,7,"[""DOID:4450""]",False
+516,DIAGNOSIS|renal failure,DIAGNOSIS,diagnosis,renal failure,renal failure,21,"[""iDISK:DC0479121""]",False
+517,"DIAGNOSIS|renal insufficiency, chronic",DIAGNOSIS,diagnosis,"renal insufficiency, chronic","renal insufficiency, chronic",157,"[""MeSH:D051436""]",False
+518,DIAGNOSIS|respiratory failure,DIAGNOSIS,diagnosis,respiratory failure,respiratory failure,97,"[""DOID:11162""]",False
+519,DIAGNOSIS|restless legs syndrome,DIAGNOSIS,diagnosis,restless legs syndrome,restless legs syndrome,4,"[""DOID:0050425""]",False
+520,DIAGNOSIS|rhabdomyolysis,DIAGNOSIS,diagnosis,rhabdomyolysis,rhabdomyolysis,4,"[""PharmGKB:PA445549""]",False
+521,DIAGNOSIS|rheumatic fever,DIAGNOSIS,diagnosis,rheumatic fever,rheumatic fever,5,"[""DOID:1586""]",False
+522,DIAGNOSIS|rheumatic heart disease,DIAGNOSIS,diagnosis,rheumatic heart disease,rheumatic heart disease,8,"[""DOID:0050827""]",False
+523,DIAGNOSIS|rheumatoid arthritis,DIAGNOSIS,diagnosis,rheumatoid arthritis,rheumatoid arthritis,22,"[""DOID:7148""]",False
+524,DIAGNOSIS|rhinitis,DIAGNOSIS,diagnosis,rhinitis,rhinitis,1,"[""DOID:4483""]",False
+525,DIAGNOSIS|rib fractures,DIAGNOSIS,diagnosis,rib fractures,rib fractures,2,"[""PharmGKB:PA445564""]",False
+526,DIAGNOSIS|right bundle branch block,DIAGNOSIS,diagnosis,right bundle branch block,right bundle branch block,1,"[""DOID:13209""]",False
+527,DIAGNOSIS|rosacea,DIAGNOSIS,diagnosis,rosacea,rosacea,1,"[""DOID:8881""]",False
+528,DIAGNOSIS|sarcoidosis,DIAGNOSIS,diagnosis,sarcoidosis,sarcoidosis,11,"[""DOID:11335""]",False
+529,DIAGNOSIS|scabies,DIAGNOSIS,diagnosis,scabies,scabies,1,"[""DOID:8295""]",False
+530,DIAGNOSIS|schizoaffective disorder,DIAGNOSIS,diagnosis,schizoaffective disorder,schizoaffective disorder,5,"[""DOID:5418""]",False
+531,DIAGNOSIS|schizophrenia,DIAGNOSIS,diagnosis,schizophrenia,schizophrenia,18,"[""DOID:5419""]",False
+532,DIAGNOSIS|schizotypal personality disorder,DIAGNOSIS,diagnosis,schizotypal personality disorder,schizotypal personality disorder,1,"[""DOID:10646""]",False
+533,DIAGNOSIS|sciatica,DIAGNOSIS,diagnosis,sciatica,sciatica,1,"[""PharmGKB:PA445612""]",False
+534,DIAGNOSIS|scleroderma,DIAGNOSIS,diagnosis,scleroderma,scleroderma,4,"[""DOID:419""]",False
+535,DIAGNOSIS|scoliosis,DIAGNOSIS,diagnosis,scoliosis,scoliosis,3,"[""DOID:0060249""]",False
+536,DIAGNOSIS|secondary hypertension,DIAGNOSIS,diagnosis,secondary hypertension,secondary hypertension,1,"[""DOID:11130""]",False
+537,"DIAGNOSIS|seizures, complex partial",DIAGNOSIS,diagnosis,"seizures, complex partial","seizures, complex partial",1,"[""iDISK:DC0479849""]",False
+538,DIAGNOSIS|septic arthritis,DIAGNOSIS,diagnosis,septic arthritis,septic arthritis,1,"[""DOID:813""]",False
+539,DIAGNOSIS|septicemia,DIAGNOSIS,diagnosis,septicemia,septicemia,9,"[""PharmGKB:PA445632""]",False
+540,DIAGNOSIS|serotonin syndrome,DIAGNOSIS,diagnosis,serotonin syndrome,serotonin syndrome,1,"[""PharmGKB:PA446956""]",False
+541,DIAGNOSIS|shock,DIAGNOSIS,diagnosis,shock,shock,7,"[""PharmGKB:PA445644""]",False
+542,"DIAGNOSIS|shock, cardiogenic",DIAGNOSIS,diagnosis,"shock, cardiogenic","shock, cardiogenic",23,"[""PharmGKB:PA445645""]",False
+543,DIAGNOSIS|shoulder pain,DIAGNOSIS,diagnosis,shoulder pain,shoulder pain,1,"[""MeSH:D020069""]",False
+544,DIAGNOSIS|sick sinus syndrome,DIAGNOSIS,diagnosis,sick sinus syndrome,sick sinus syndrome,13,"[""DOID:13884""]",False
+545,DIAGNOSIS|sickle cell anemia,DIAGNOSIS,diagnosis,sickle cell anemia,sickle cell anemia,1,"[""DOID:10923"", ""KEGG:H00229""]",False
+546,DIAGNOSIS|sickle cell trait,DIAGNOSIS,diagnosis,sickle cell trait,sickle cell trait,1,"[""PharmGKB:PA445660""]",False
+547,DIAGNOSIS|sinusitis,DIAGNOSIS,diagnosis,sinusitis,sinusitis,3,"[""DOID:0050127"", ""PharmGKB:PA445672""]",False
+548,DIAGNOSIS|sjogren's syndrome,DIAGNOSIS,diagnosis,sjogren's syndrome,sjogren's syndrome,2,"[""DOID:12894""]",False
+549,DIAGNOSIS|skin squamous cell carcinoma,DIAGNOSIS,diagnosis,skin squamous cell carcinoma,skin squamous cell carcinoma,3,"[""DOID:3151""]",False
+550,DIAGNOSIS|sleep apnea,DIAGNOSIS,diagnosis,sleep apnea,sleep apnea,30,"[""DOID:0050847""]",False
+551,DIAGNOSIS|spina bifida,DIAGNOSIS,diagnosis,spina bifida,spina bifida,1,"[""DOID:0080016""]",False
+552,DIAGNOSIS|spinal cord compression nos,DIAGNOSIS,diagnosis,spinal cord compression nos,spinal cord compression nos,1,"[""PharmGKB:PA165109100""]",False
+553,DIAGNOSIS|spinal stenosis,DIAGNOSIS,diagnosis,spinal stenosis,spinal stenosis,22,"[""DOID:6725""]",False
+554,DIAGNOSIS|spondylosis,DIAGNOSIS,diagnosis,spondylosis,spondylosis,1,"[""DOID:2247""]",False
+555,DIAGNOSIS|squamous cell carcinoma,DIAGNOSIS,diagnosis,squamous cell carcinoma,squamous cell carcinoma,3,"[""DOID:1749""]",False
+556,DIAGNOSIS|st elevation myocardial infarction,DIAGNOSIS,diagnosis,st elevation myocardial infarction,st elevation myocardial infarction,18,"[""MeSH:D000072657""]",False
+557,DIAGNOSIS|status epilepticus,DIAGNOSIS,diagnosis,status epilepticus,status epilepticus,1,"[""DOID:1824""]",False
+558,DIAGNOSIS|striatonigral degeneration,DIAGNOSIS,diagnosis,striatonigral degeneration,striatonigral degeneration,1,"[""DOID:4751""]",False
+559,DIAGNOSIS|stroke,DIAGNOSIS,diagnosis,stroke,stroke,10,"[""PharmGKB:PA447054""]",False
+560,DIAGNOSIS|stroke ischemic,DIAGNOSIS,diagnosis,stroke ischemic,stroke ischemic,1,"[""iDISK:DC0479595""]",False
+561,DIAGNOSIS|strongylida infections,DIAGNOSIS,diagnosis,strongylida infections,strongylida infections,1,"[""PharmGKB:PA166048836""]",False
+562,DIAGNOSIS|subarachnoid hemorrhage,DIAGNOSIS,diagnosis,subarachnoid hemorrhage,subarachnoid hemorrhage,6,"[""PharmGKB:PA445759""]",False
+563,DIAGNOSIS|substance abuse,DIAGNOSIS,diagnosis,substance abuse,substance abuse,2,"[""DOID:302""]",False
+564,DIAGNOSIS|supraventricular tachycardia,DIAGNOSIS,diagnosis,supraventricular tachycardia,supraventricular tachycardia,12,"[""iDISK:DC0478563""]",False
+565,DIAGNOSIS|syncope,DIAGNOSIS,diagnosis,syncope,syncope,9,"[""PharmGKB:PA445787""]",False
+566,"DIAGNOSIS|syncope, vasovagal",DIAGNOSIS,diagnosis,"syncope, vasovagal","syncope, vasovagal",1,"[""PharmGKB:PA446835""]",False
+567,DIAGNOSIS|syndrome,DIAGNOSIS,diagnosis,syndrome,syndrome,1,"[""DOID:225""]",False
+568,DIAGNOSIS|systemic lupus erythematosus,DIAGNOSIS,diagnosis,systemic lupus erythematosus,systemic lupus erythematosus,8,"[""DOID:9074""]",False
+569,DIAGNOSIS|systolic heart failure,DIAGNOSIS,diagnosis,systolic heart failure,systolic heart failure,72,"[""DOID:9651""]",False
+570,DIAGNOSIS|tachycardia,DIAGNOSIS,diagnosis,tachycardia,tachycardia,5,"[""PharmGKB:PA445802""]",False
+571,"DIAGNOSIS|tachycardia, sinus",DIAGNOSIS,diagnosis,"tachycardia, sinus","tachycardia, sinus",2,"[""PharmGKB:PA445808""]",False
+572,"DIAGNOSIS|tachycardia, supraventricular",DIAGNOSIS,diagnosis,"tachycardia, supraventricular","tachycardia, supraventricular",1,"[""PharmGKB:PA445809""]",False
+573,DIAGNOSIS|takayasu's arteritis,DIAGNOSIS,diagnosis,takayasu's arteritis,takayasu's arteritis,1,"[""DOID:2508""]",False
+574,DIAGNOSIS|temporal arteritis,DIAGNOSIS,diagnosis,temporal arteritis,temporal arteritis,2,"[""DOID:13375""]",False
+575,DIAGNOSIS|tension-type headache,DIAGNOSIS,diagnosis,tension-type headache,tension-type headache,1,"[""PharmGKB:PA446764""]",False
+576,DIAGNOSIS|tetany,DIAGNOSIS,diagnosis,tetany,tetany,1,"[""PharmGKB:PA166048764""]",False
+577,DIAGNOSIS|thrombocytopenia,DIAGNOSIS,diagnosis,thrombocytopenia,thrombocytopenia,47,"[""DOID:1588""]",False
+578,DIAGNOSIS|thrombocytosis,DIAGNOSIS,diagnosis,thrombocytosis,thrombocytosis,3,"[""DOID:2228""]",False
+579,DIAGNOSIS|thrombophilia,DIAGNOSIS,diagnosis,thrombophilia,thrombophilia,1,"[""DOID:2452""]",False
+580,DIAGNOSIS|thrombophlebitis,DIAGNOSIS,diagnosis,thrombophlebitis,thrombophlebitis,1,"[""DOID:3875""]",False
+581,DIAGNOSIS|thyroid gland cancer,DIAGNOSIS,diagnosis,thyroid gland cancer,thyroid gland cancer,1,"[""DOID:1781""]",False
+582,DIAGNOSIS|thyroid nodule,DIAGNOSIS,diagnosis,thyroid nodule,thyroid nodule,1,"[""PharmGKB:PA446356""]",False
+583,DIAGNOSIS|tinea corporis,DIAGNOSIS,diagnosis,tinea corporis,tinea corporis,1,"[""DOID:12179""]",False
+584,DIAGNOSIS|tonsillectomy,DIAGNOSIS,diagnosis,tonsillectomy,tonsillectomy,2,"[""PharmGKB:PA166169457""]",False
+585,DIAGNOSIS|torsades de pointes,DIAGNOSIS,diagnosis,torsades de pointes,torsades de pointes,2,"[""PharmGKB:PA446294""]",False
+586,DIAGNOSIS|toxic encephalopathy,DIAGNOSIS,diagnosis,toxic encephalopathy,toxic encephalopathy,1,"[""DOID:3602""]",False
+587,DIAGNOSIS|trachea carcinoma in situ,DIAGNOSIS,diagnosis,trachea carcinoma in situ,trachea carcinoma in situ,1,"[""DOID:8802""]",False
+588,DIAGNOSIS|tracheal cancer,DIAGNOSIS,diagnosis,tracheal cancer,tracheal cancer,1,"[""DOID:11920""]",False
+589,DIAGNOSIS|tracheal stenosis,DIAGNOSIS,diagnosis,tracheal stenosis,tracheal stenosis,5,"[""DOID:3227""]",False
+590,DIAGNOSIS|tracheitis,DIAGNOSIS,diagnosis,tracheitis,tracheitis,1,"[""DOID:9392""]",False
+591,DIAGNOSIS|tracheobronchomalacia,DIAGNOSIS,diagnosis,tracheobronchomalacia,tracheobronchomalacia,11,"[""PharmGKB:PA165108897""]",False
+592,DIAGNOSIS|tracheomalacia,DIAGNOSIS,diagnosis,tracheomalacia,tracheomalacia,10,"[""DOID:0060313"", ""MeSH:D055090""]",False
+593,DIAGNOSIS|transitional cell carcinoma,DIAGNOSIS,diagnosis,transitional cell carcinoma,transitional cell carcinoma,3,"[""DOID:2671""]",False
+594,DIAGNOSIS|tremor,DIAGNOSIS,diagnosis,tremor,tremor,1,"[""PharmGKB:PA445917""]",False
+595,DIAGNOSIS|trigeminal neuralgia,DIAGNOSIS,diagnosis,trigeminal neuralgia,trigeminal neuralgia,2,"[""DOID:12098""]",False
+596,DIAGNOSIS|tuberculosis,DIAGNOSIS,diagnosis,tuberculosis,tuberculosis,3,"[""DOID:399"", ""KEGG:H00342""]",False
+597,"DIAGNOSIS|tuberculosis, spinal",DIAGNOSIS,diagnosis,"tuberculosis, spinal","tuberculosis, spinal",1,"[""MeSH:D014399""]",False
+598,DIAGNOSIS|type 1 diabetes mellitus,DIAGNOSIS,diagnosis,type 1 diabetes mellitus,type 1 diabetes mellitus,61,"[""DOID:9744""]",False
+599,DIAGNOSIS|type 2 diabetes mellitus,DIAGNOSIS,diagnosis,type 2 diabetes mellitus,type 2 diabetes mellitus,368,"[""DOID:9352""]",False
+600,DIAGNOSIS|ulcerative colitis,DIAGNOSIS,diagnosis,ulcerative colitis,ulcerative colitis,6,"[""DOID:8577""]",False
+601,DIAGNOSIS|umbilical hernia,DIAGNOSIS,diagnosis,umbilical hernia,umbilical hernia,1,"[""DOID:0060321""]",False
+602,DIAGNOSIS|upper extremity deep vein thrombosis,DIAGNOSIS,diagnosis,upper extremity deep vein thrombosis,upper extremity deep vein thrombosis,1,"[""MeSH:D056824""]",False
+603,DIAGNOSIS|upper respiratory infections,DIAGNOSIS,diagnosis,upper respiratory infections,upper respiratory infections,2,"[""iDISK:DC0479190""]",False
+604,DIAGNOSIS|uremia,DIAGNOSIS,diagnosis,uremia,uremia,3,"[""DOID:4676""]",False
+605,DIAGNOSIS|urinary bladder cancer,DIAGNOSIS,diagnosis,urinary bladder cancer,urinary bladder cancer,2,"[""DOID:11054""]",False
+606,"DIAGNOSIS|urinary bladder, overactive",DIAGNOSIS,diagnosis,"urinary bladder, overactive","urinary bladder, overactive",1,"[""MeSH:D053201""]",False
+607,DIAGNOSIS|urinary incontinence,DIAGNOSIS,diagnosis,urinary incontinence,urinary incontinence,5,"[""PharmGKB:PA445990""]",False
+608,"DIAGNOSIS|urinary incontinence, urge",DIAGNOSIS,diagnosis,"urinary incontinence, urge","urinary incontinence, urge",1,"[""MeSH:D053202""]",False
+609,DIAGNOSIS|urinary retention,DIAGNOSIS,diagnosis,urinary retention,urinary retention,18,"[""PharmGKB:PA446264""]",False
+610,DIAGNOSIS|urinary tract infection,DIAGNOSIS,diagnosis,urinary tract infection,urinary tract infection,168,"[""DOID:0080784""]",False
+611,DIAGNOSIS|urinary tract infection recurrent,DIAGNOSIS,diagnosis,urinary tract infection recurrent,urinary tract infection recurrent,3,"[""iDISK:DC0479577""]",False
+612,DIAGNOSIS|uterine fibroid,DIAGNOSIS,diagnosis,uterine fibroid,uterine fibroid,1,"[""DOID:13223""]",False
+613,DIAGNOSIS|vaginal bleeding,DIAGNOSIS,diagnosis,vaginal bleeding,vaginal bleeding,1,"[""PharmGKB:PA166159451""]",False
+614,DIAGNOSIS|varicose veins,DIAGNOSIS,diagnosis,varicose veins,varicose veins,1,"[""DOID:799""]",False
+615,DIAGNOSIS|vascular dementia,DIAGNOSIS,diagnosis,vascular dementia,vascular dementia,1,"[""DOID:8725""]",False
+616,DIAGNOSIS|venous insufficiency,DIAGNOSIS,diagnosis,venous insufficiency,venous insufficiency,1,"[""DOID:10128""]",False
+617,DIAGNOSIS|venous stasis syndrome,DIAGNOSIS,diagnosis,venous stasis syndrome,venous stasis syndrome,1,"[""PharmGKB:PA165109189""]",False
+618,DIAGNOSIS|ventilator-acquired pneumonia,DIAGNOSIS,diagnosis,ventilator-acquired pneumonia,ventilator-acquired pneumonia,21,"[""PharmGKB:PA165108894""]",False
+619,"DIAGNOSIS|ventricular dysfunction, left",DIAGNOSIS,diagnosis,"ventricular dysfunction, left","ventricular dysfunction, left",6,"[""PharmGKB:PA446737""]",False
+620,DIAGNOSIS|ventricular fibrillation,DIAGNOSIS,diagnosis,ventricular fibrillation,ventricular fibrillation,5,"[""PharmGKB:PA446028""]",False
+621,DIAGNOSIS|ventricular septal rupture,DIAGNOSIS,diagnosis,ventricular septal rupture,ventricular septal rupture,1,"[""MeSH:D018658""]",False
+622,DIAGNOSIS|viral pneumonia,DIAGNOSIS,diagnosis,viral pneumonia,viral pneumonia,1,"[""DOID:10533""]",False
+623,DIAGNOSIS|vitamin b12 deficiency,DIAGNOSIS,diagnosis,vitamin b12 deficiency,vitamin b12 deficiency,5,"[""DOID:0050731""]",False
+624,DIAGNOSIS|vitamin b12 deficiency anaemia,DIAGNOSIS,diagnosis,vitamin b12 deficiency anaemia,vitamin b12 deficiency anaemia,1,"[""KEGG:H01277""]",False
+625,DIAGNOSIS|vitamin d deficiency,DIAGNOSIS,diagnosis,vitamin d deficiency,vitamin d deficiency,2,"[""PharmGKB:PA446044""]",False
+626,DIAGNOSIS|vitreous hemorrhage,DIAGNOSIS,diagnosis,vitreous hemorrhage,vitreous hemorrhage,1,"[""MeSH:D014823""]",False
+627,DIAGNOSIS|wound infection,DIAGNOSIS,diagnosis,wound infection,wound infection,8,"[""PharmGKB:PA446078""]",False
+628,SDOH|Age|50-64 years,SDOH,Age,50-64 years,age: 50-64 years,831,,
+629,SDOH|Age|65-74 years,SDOH,Age,65-74 years,age: 65-74 years,890,,
+630,SDOH|Age|75-84 years,SDOH,Age,75-84 years,age: 75-84 years,914,,
+631,SDOH|Age|85 years or older,SDOH,Age,85 years or older,age: 85 years or older,275,,
+632,SDOH|Age|under 50 years,SDOH,Age,under 50 years,age: under 50 years,255,,
+633,SDOH|Alcohol|Abstinent/No Use,SDOH,Alcohol,Abstinent/No Use,alcohol use: Abstinent/No Use,780,,
+634,SDOH|Alcohol|Current Heavy Use,SDOH,Alcohol,Current Heavy Use,alcohol use: Current Heavy Use,63,,
+635,SDOH|Alcohol|Current Moderate/Social Use,SDOH,Alcohol,Current Moderate/Social Use,alcohol use: Current Moderate/Social Use,201,,
+636,SDOH|Alcohol|Former Heavy Use,SDOH,Alcohol,Former Heavy Use,alcohol use: Former Heavy Use,70,,
+637,SDOH|Alcohol|Former Moderate Use,SDOH,Alcohol,Former Moderate Use,alcohol use: Former Moderate Use,22,,
+638,SDOH|Alcohol|Occasional/Rare Use,SDOH,Alcohol,Occasional/Rare Use,alcohol use: Occasional/Rare Use,453,,
+639,"SDOH|Alcohol|Past Use, Not Current",SDOH,Alcohol,"Past Use, Not Current","alcohol use: Past Use, Not Current",195,,
+640,SDOH|Drug|Current Drug Use,SDOH,Drug,Current Drug Use,drug use: Current Drug Use,68,,
+641,SDOH|Drug|No Drug Use,SDOH,Drug,No Drug Use,drug use: No Drug Use,541,,
+642,SDOH|Drug|Past Drug Use,SDOH,Drug,Past Drug Use,drug use: Past Drug Use,114,,
+643,SDOH|Drug|Polysubstance Use,SDOH,Drug,Polysubstance Use,drug use: Polysubstance Use,20,,
+644,SDOH|Employment|Employed (Full-Time),SDOH,Employment,Employed (Full-Time),employment: Employed (Full-Time),104,,
+645,SDOH|Employment|Employed (Part-Time),SDOH,Employment,Employed (Part-Time),employment: Employed (Part-Time),32,,
+646,SDOH|Employment|On Disability,SDOH,Employment,On Disability,employment: On Disability,111,,
+647,SDOH|Employment|Retired,SDOH,Employment,Retired,employment: Retired,609,,
+648,SDOH|Employment|Self-Employed/Own Business,SDOH,Employment,Self-Employed/Own Business,employment: Self-Employed/Own Business,24,,
+649,SDOH|Employment|Student/Other Education,SDOH,Employment,Student/Other Education,employment: Student/Other Education,2,,
+650,SDOH|Employment|Unemployed,SDOH,Employment,Unemployed,employment: Unemployed,158,,
+651,SDOH|Gender|F,SDOH,Gender,F,sex: female,1659,,
+652,SDOH|Gender|M,SDOH,Gender,M,sex: male,1856,,
+653,SDOH|Housing|Home with 24/7 Care Services,SDOH,Housing,Home with 24/7 Care Services,housing: Home with 24/7 Care Services,16,,
+654,SDOH|Housing|Homelessness/Sheltered Living,SDOH,Housing,Homelessness/Sheltered Living,housing: Homelessness/Sheltered Living,17,,
+655,SDOH|Housing|Housing Instability/Unsafe Environment,SDOH,Housing,Housing Instability/Unsafe Environment,housing: Housing Instability/Unsafe Environment,7,,
+656,SDOH|Housing|Institutional/Long-Term Care,SDOH,Housing,Institutional/Long-Term Care,housing: Institutional/Long-Term Care,171,,
+657,SDOH|Housing|Living Alone,SDOH,Housing,Living Alone,housing: Living Alone,285,,
+658,SDOH|Housing|Living with Family Members,SDOH,Housing,Living with Family Members,housing: Living with Family Members,342,,
+659,SDOH|Housing|Living with Non-Family Members,SDOH,Housing,Living with Non-Family Members,housing: Living with Non-Family Members,28,,
+660,SDOH|Housing|Residential Housing Type,SDOH,Housing,Residential Housing Type,housing: Residential Housing Type,68,,
+661,SDOH|Housing|Senior Housing/Retirement Communities,SDOH,Housing,Senior Housing/Retirement Communities,housing: Senior Housing/Retirement Communities,53,,
+662,SDOH|Language|English Proficient,SDOH,Language,English Proficient,language: English Proficient,3,,
+663,SDOH|Language|Limited English Proficiency,SDOH,Language,Limited English Proficiency,language: Limited English Proficiency,4,,
+664,SDOH|Language|Multilingual/Mixed Language Proficiency,SDOH,Language,Multilingual/Mixed Language Proficiency,language: Multilingual/Mixed Language Proficiency,1,,
+665,SDOH|Language|Non-English Primary Language,SDOH,Language,Non-English Primary Language,language: Non-English Primary Language,202,,
+666,SDOH|Marital Status|Divorced/Separated,SDOH,Marital Status,Divorced/Separated,marital status: Divorced/Separated,122,,
+667,SDOH|Marital Status|Married,SDOH,Marital Status,Married,marital status: Married,518,,
+668,SDOH|Marital Status|Single/Never Married,SDOH,Marital Status,Single/Never Married,marital status: Single/Never Married,86,,
+669,SDOH|Marital Status|Widowed,SDOH,Marital Status,Widowed,marital status: Widowed,182,,
+670,SDOH|Parental|Caregiver for Parents/Spouse,SDOH,Parental,Caregiver for Parents/Spouse,parental and family role: Caregiver for Parents/Spouse,10,,
+671,SDOH|Parental|Family History/Other Family Members,SDOH,Parental,Family History/Other Family Members,parental and family role: Family History/Other Family Members,26,,
+672,SDOH|Parental|Has Children (Not Involved or Not Local),SDOH,Parental,Has Children (Not Involved or Not Local),parental and family role: Has Children (Not Involved or Not Local),15,,
+673,SDOH|Parental|Has Children (Present and Involved),SDOH,Parental,Has Children (Present and Involved),parental and family role: Has Children (Present and Involved),162,,
+674,SDOH|Parental|No Children,SDOH,Parental,No Children,parental and family role: No Children,27,,
+675,SDOH|Social_Support|Community/Non-Family Resources,SDOH,Social_Support,Community/Non-Family Resources,social support: Community/Non-Family Resources,18,,
+676,SDOH|Social_Support|Family Caregivers,SDOH,Social_Support,Family Caregivers,social support: Family Caregivers,346,,
+677,SDOH|Social_Support|Lack of Social Support,SDOH,Social_Support,Lack of Social Support,social support: Lack of Social Support,14,,
+678,SDOH|Social_Support|Living Arrangements,SDOH,Social_Support,Living Arrangements,social support: Living Arrangements,300,,
+679,SDOH|Social_Support|Mixed Support Systems,SDOH,Social_Support,Mixed Support Systems,social support: Mixed Support Systems,79,,
+680,SDOH|Social_Support|Professional Caregivers,SDOH,Social_Support,Professional Caregivers,social support: Professional Caregivers,68,,
+681,SDOH|Social_Support|Social/Emotional Support,SDOH,Social_Support,Social/Emotional Support,social support: Social/Emotional Support,27,,
+682,SDOH|Tobacco|Current Smoker,SDOH,Tobacco,Current Smoker,tobacco use: Current Smoker,259,,
+683,SDOH|Tobacco|Former Smoker,SDOH,Tobacco,Former Smoker,tobacco use: Former Smoker,908,,
+684,SDOH|Tobacco|High Pack-Year History,SDOH,Tobacco,High Pack-Year History,tobacco use: High Pack-Year History,319,,
+685,SDOH|Tobacco|Never Smoker,SDOH,Tobacco,Never Smoker,tobacco use: Never Smoker,190,,
+686,SDOH|Tobacco|Occasional/Intermittent Use,SDOH,Tobacco,Occasional/Intermittent Use,tobacco use: Occasional/Intermittent Use,31,,
+687,SDOH|Tobacco|Past Tobacco Use,SDOH,Tobacco,Past Tobacco Use,tobacco use: Past Tobacco Use,75,,
+688,SDOH|Tobacco|Remote Tobacco Use,SDOH,Tobacco,Remote Tobacco Use,tobacco use: Remote Tobacco Use,178,,
+689,SDOH|Transportation|Arranged Transportation,SDOH,Transportation,Arranged Transportation,transportation: Arranged Transportation,3,,
+690,SDOH|Transportation|Assisted by Companion,SDOH,Transportation,Assisted by Companion,transportation: Assisted by Companion,3,,
+691,SDOH|Transportation|Multiple Transportation Aids,SDOH,Transportation,Multiple Transportation Aids,transportation: Multiple Transportation Aids,3,,
+692,SDOH|Transportation|Non-Driver,SDOH,Transportation,Non-Driver,transportation: Non-Driver,4,,
+693,SDOH|Transportation|Primary Transportation Method,SDOH,Transportation,Primary Transportation Method,transportation: Primary Transportation Method,8,,
+694,SDOH|Transportation|Self-Driven,SDOH,Transportation,Self-Driven,transportation: Self-Driven,8,,
+695,SDOH|Transportation|Transportation Limitations,SDOH,Transportation,Transportation Limitations,transportation: Transportation Limitations,3,,

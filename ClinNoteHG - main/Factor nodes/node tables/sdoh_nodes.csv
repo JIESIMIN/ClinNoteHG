@@ -1,0 +1,69 @@
+node_id,group,factor,value,name,n_admissions
+SDOH|Gender|M,SDOH,Gender,M,sex: male,1856
+SDOH|Gender|F,SDOH,Gender,F,sex: female,1659
+SDOH|Age|75-84 years,SDOH,Age,75-84 years,age: 75-84 years,914
+SDOH|Age|65-74 years,SDOH,Age,65-74 years,age: 65-74 years,890
+SDOH|Age|50-64 years,SDOH,Age,50-64 years,age: 50-64 years,831
+SDOH|Age|85 years or older,SDOH,Age,85 years or older,age: 85 years or older,275
+SDOH|Age|under 50 years,SDOH,Age,under 50 years,age: under 50 years,255
+SDOH|Marital Status|Married,SDOH,Marital Status,Married,marital status: Married,518
+SDOH|Marital Status|Widowed,SDOH,Marital Status,Widowed,marital status: Widowed,182
+SDOH|Marital Status|Divorced/Separated,SDOH,Marital Status,Divorced/Separated,marital status: Divorced/Separated,122
+SDOH|Marital Status|Single/Never Married,SDOH,Marital Status,Single/Never Married,marital status: Single/Never Married,86
+SDOH|Language|Non-English Primary Language,SDOH,Language,Non-English Primary Language,language: Non-English Primary Language,202
+SDOH|Language|Limited English Proficiency,SDOH,Language,Limited English Proficiency,language: Limited English Proficiency,4
+SDOH|Language|English Proficient,SDOH,Language,English Proficient,language: English Proficient,3
+SDOH|Language|Multilingual/Mixed Language Proficiency,SDOH,Language,Multilingual/Mixed Language Proficiency,language: Multilingual/Mixed Language Proficiency,1
+SDOH|Alcohol|Abstinent/No Use,SDOH,Alcohol,Abstinent/No Use,alcohol use: Abstinent/No Use,780
+SDOH|Alcohol|Occasional/Rare Use,SDOH,Alcohol,Occasional/Rare Use,alcohol use: Occasional/Rare Use,453
+SDOH|Alcohol|Current Moderate/Social Use,SDOH,Alcohol,Current Moderate/Social Use,alcohol use: Current Moderate/Social Use,201
+"SDOH|Alcohol|Past Use, Not Current",SDOH,Alcohol,"Past Use, Not Current","alcohol use: Past Use, Not Current",195
+SDOH|Alcohol|Former Heavy Use,SDOH,Alcohol,Former Heavy Use,alcohol use: Former Heavy Use,70
+SDOH|Alcohol|Current Heavy Use,SDOH,Alcohol,Current Heavy Use,alcohol use: Current Heavy Use,63
+SDOH|Alcohol|Former Moderate Use,SDOH,Alcohol,Former Moderate Use,alcohol use: Former Moderate Use,22
+SDOH|Employment|Retired,SDOH,Employment,Retired,employment: Retired,609
+SDOH|Employment|Unemployed,SDOH,Employment,Unemployed,employment: Unemployed,158
+SDOH|Employment|On Disability,SDOH,Employment,On Disability,employment: On Disability,111
+SDOH|Employment|Employed (Full-Time),SDOH,Employment,Employed (Full-Time),employment: Employed (Full-Time),104
+SDOH|Employment|Employed (Part-Time),SDOH,Employment,Employed (Part-Time),employment: Employed (Part-Time),32
+SDOH|Employment|Self-Employed/Own Business,SDOH,Employment,Self-Employed/Own Business,employment: Self-Employed/Own Business,24
+SDOH|Employment|Student/Other Education,SDOH,Employment,Student/Other Education,employment: Student/Other Education,2
+SDOH|Tobacco|Former Smoker,SDOH,Tobacco,Former Smoker,tobacco use: Former Smoker,908
+SDOH|Tobacco|High Pack-Year History,SDOH,Tobacco,High Pack-Year History,tobacco use: High Pack-Year History,319
+SDOH|Tobacco|Current Smoker,SDOH,Tobacco,Current Smoker,tobacco use: Current Smoker,259
+SDOH|Tobacco|Never Smoker,SDOH,Tobacco,Never Smoker,tobacco use: Never Smoker,190
+SDOH|Tobacco|Remote Tobacco Use,SDOH,Tobacco,Remote Tobacco Use,tobacco use: Remote Tobacco Use,178
+SDOH|Tobacco|Past Tobacco Use,SDOH,Tobacco,Past Tobacco Use,tobacco use: Past Tobacco Use,75
+SDOH|Tobacco|Occasional/Intermittent Use,SDOH,Tobacco,Occasional/Intermittent Use,tobacco use: Occasional/Intermittent Use,31
+SDOH|Transportation|Primary Transportation Method,SDOH,Transportation,Primary Transportation Method,transportation: Primary Transportation Method,8
+SDOH|Transportation|Self-Driven,SDOH,Transportation,Self-Driven,transportation: Self-Driven,8
+SDOH|Transportation|Non-Driver,SDOH,Transportation,Non-Driver,transportation: Non-Driver,4
+SDOH|Transportation|Arranged Transportation,SDOH,Transportation,Arranged Transportation,transportation: Arranged Transportation,3
+SDOH|Transportation|Assisted by Companion,SDOH,Transportation,Assisted by Companion,transportation: Assisted by Companion,3
+SDOH|Transportation|Multiple Transportation Aids,SDOH,Transportation,Multiple Transportation Aids,transportation: Multiple Transportation Aids,3
+SDOH|Transportation|Transportation Limitations,SDOH,Transportation,Transportation Limitations,transportation: Transportation Limitations,3
+SDOH|Drug|No Drug Use,SDOH,Drug,No Drug Use,drug use: No Drug Use,541
+SDOH|Drug|Past Drug Use,SDOH,Drug,Past Drug Use,drug use: Past Drug Use,114
+SDOH|Drug|Current Drug Use,SDOH,Drug,Current Drug Use,drug use: Current Drug Use,68
+SDOH|Drug|Polysubstance Use,SDOH,Drug,Polysubstance Use,drug use: Polysubstance Use,20
+SDOH|Parental|Has Children (Present and Involved),SDOH,Parental,Has Children (Present and Involved),parental and family role: Has Children (Present and Involved),162
+SDOH|Parental|No Children,SDOH,Parental,No Children,parental and family role: No Children,27
+SDOH|Parental|Family History/Other Family Members,SDOH,Parental,Family History/Other Family Members,parental and family role: Family History/Other Family Members,26
+SDOH|Parental|Has Children (Not Involved or Not Local),SDOH,Parental,Has Children (Not Involved or Not Local),parental and family role: Has Children (Not Involved or Not Local),15
+SDOH|Parental|Caregiver for Parents/Spouse,SDOH,Parental,Caregiver for Parents/Spouse,parental and family role: Caregiver for Parents/Spouse,10
+SDOH|Housing|Living with Family Members,SDOH,Housing,Living with Family Members,housing: Living with Family Members,342
+SDOH|Housing|Living Alone,SDOH,Housing,Living Alone,housing: Living Alone,285
+SDOH|Housing|Institutional/Long-Term Care,SDOH,Housing,Institutional/Long-Term Care,housing: Institutional/Long-Term Care,171
+SDOH|Housing|Residential Housing Type,SDOH,Housing,Residential Housing Type,housing: Residential Housing Type,68
+SDOH|Housing|Senior Housing/Retirement Communities,SDOH,Housing,Senior Housing/Retirement Communities,housing: Senior Housing/Retirement Communities,53
+SDOH|Housing|Living with Non-Family Members,SDOH,Housing,Living with Non-Family Members,housing: Living with Non-Family Members,28
+SDOH|Housing|Homelessness/Sheltered Living,SDOH,Housing,Homelessness/Sheltered Living,housing: Homelessness/Sheltered Living,17
+SDOH|Housing|Home with 24/7 Care Services,SDOH,Housing,Home with 24/7 Care Services,housing: Home with 24/7 Care Services,16
+SDOH|Housing|Housing Instability/Unsafe Environment,SDOH,Housing,Housing Instability/Unsafe Environment,housing: Housing Instability/Unsafe Environment,7
+SDOH|Social_Support|Family Caregivers,SDOH,Social_Support,Family Caregivers,social support: Family Caregivers,346
+SDOH|Social_Support|Living Arrangements,SDOH,Social_Support,Living Arrangements,social support: Living Arrangements,300
+SDOH|Social_Support|Mixed Support Systems,SDOH,Social_Support,Mixed Support Systems,social support: Mixed Support Systems,79
+SDOH|Social_Support|Professional Caregivers,SDOH,Social_Support,Professional Caregivers,social support: Professional Caregivers,68
+SDOH|Social_Support|Social/Emotional Support,SDOH,Social_Support,Social/Emotional Support,social support: Social/Emotional Support,27
+SDOH|Social_Support|Community/Non-Family Resources,SDOH,Social_Support,Community/Non-Family Resources,social support: Community/Non-Family Resources,18
+SDOH|Social_Support|Lack of Social Support,SDOH,Social_Support,Lack of Social Support,social support: Lack of Social Support,14
