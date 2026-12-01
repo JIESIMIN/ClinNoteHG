@@ -1,0 +1,32 @@
+node_id,group,factor,value,name,n_admissions
+CLINICAL|Temperature|<=35.0,CLINICAL,Temperature,<=35.0,body temperature: at or below 35.0 degrees Celsius,87
+CLINICAL|Temperature|35.1-36.0,CLINICAL,Temperature,35.1-36.0,body temperature: 35.1 to 36.0 degrees Celsius,493
+CLINICAL|Temperature|36.1-38.0,CLINICAL,Temperature,36.1-38.0,body temperature: 36.1 to 38.0 degrees Celsius,2178
+CLINICAL|Temperature|38.1-39.0,CLINICAL,Temperature,38.1-39.0,body temperature: 38.1 to 39.0 degrees Celsius,234
+CLINICAL|Temperature|>=39.1,CLINICAL,Temperature,>=39.1,body temperature: at or above 39.1 degrees Celsius,108
+CLINICAL|HR|<=40,CLINICAL,HR,<=40,heart rate: at or below 40 beats per minute,40
+CLINICAL|HR|41-50,CLINICAL,HR,41-50,heart rate: 41 to 50 beats per minute,76
+CLINICAL|HR|51-90,CLINICAL,HR,51-90,heart rate: 51 to 90 beats per minute,2323
+CLINICAL|HR|91-110,CLINICAL,HR,91-110,heart rate: 91 to 110 beats per minute,869
+CLINICAL|HR|111-130,CLINICAL,HR,111-130,heart rate: 111 to 130 beats per minute,320
+CLINICAL|HR|>=131,CLINICAL,HR,>=131,heart rate: at or above 131 beats per minute,118
+CLINICAL|RR|<=8,CLINICAL,RR,<=8,respiratory rate: at or below 8 breaths per minute,11
+CLINICAL|RR|9-11,CLINICAL,RR,9-11,respiratory rate: 9 to 11 breaths per minute,35
+CLINICAL|RR|12-20,CLINICAL,RR,12-20,respiratory rate: 12 to 20 breaths per minute,2178
+CLINICAL|RR|21-24,CLINICAL,RR,21-24,respiratory rate: 21 to 24 breaths per minute,618
+CLINICAL|RR|>=25,CLINICAL,RR,>=25,respiratory rate: at or above 25 breaths per minute,492
+CLINICAL|SPO2|<=91,CLINICAL,SPO2,<=91,oxygen saturation: at or below 91 percent,381
+CLINICAL|SPO2|92-93,CLINICAL,SPO2,92-93,oxygen saturation: 92 to 93 percent,336
+CLINICAL|SPO2|94-95,CLINICAL,SPO2,94-95,oxygen saturation: 94 to 95 percent,668
+CLINICAL|SPO2|>=96,CLINICAL,SPO2,>=96,oxygen saturation: at or above 96 percent,2370
+CLINICAL|BP_SYS|<90,CLINICAL,BP_SYS,<90,systolic blood pressure: below 90 millimeters of mercury,310
+CLINICAL|BP_SYS|90-<120,CLINICAL,BP_SYS,90-<120,systolic blood pressure: at least 90 and below 120 millimeters of mercury,1509
+CLINICAL|BP_SYS|120-<130,CLINICAL,BP_SYS,120-<130,systolic blood pressure: at least 120 and below 130 millimeters of mercury,672
+CLINICAL|BP_SYS|130-<140,CLINICAL,BP_SYS,130-<140,systolic blood pressure: at least 130 and below 140 millimeters of mercury,577
+CLINICAL|BP_SYS|140-180,CLINICAL,BP_SYS,140-180,systolic blood pressure: 140 to 180 millimeters of mercury inclusive,929
+CLINICAL|BP_SYS|>180,CLINICAL,BP_SYS,>180,systolic blood pressure: above 180 millimeters of mercury,182
+CLINICAL|BP_DIA|<60,CLINICAL,BP_DIA,<60,diastolic blood pressure: below 60 millimeters of mercury,1435
+CLINICAL|BP_DIA|60-<80,CLINICAL,BP_DIA,60-<80,diastolic blood pressure: at least 60 and below 80 millimeters of mercury,1728
+CLINICAL|BP_DIA|80-<90,CLINICAL,BP_DIA,80-<90,diastolic blood pressure: at least 80 and below 90 millimeters of mercury,492
+CLINICAL|BP_DIA|90-120,CLINICAL,BP_DIA,90-120,diastolic blood pressure: 90 to 120 millimeters of mercury inclusive,413
+CLINICAL|BP_DIA|>120,CLINICAL,BP_DIA,>120,diastolic blood pressure: above 120 millimeters of mercury,46
