@@ -1,0 +1,56 @@
+{
+  "created": "2026-12-01 04:32:30",
+  "inputs": {
+    "admissions": "ClinNoteHG/Hypergraph Construction/admission_order_model.csv",
+    "incidence_matrix": "ClinNoteHG/Enriched Hypergraph/ROC Threshold/results/incidence_matrix_enriched.npz",
+    "folds": "ClinNoteHG/Hypergraph Construction/training_results_2layer128_val_auc_f1/cv_splits.csv",
+    "predictions": {
+      "ClinNoteHG": [
+        "ClinNoteHG/Enriched Hypergraph/ROC Threshold/results/test_predictions.csv",
+        null
+      ],
+      "ClinNoteHG w/o cross-admission MP": [
+        "ClinNoteHG/Ablation/message_passing_ablation_results/test_predictions.csv",
+        [
+          "model",
+          "no_cross_admission"
+        ]
+      ],
+      "Binary factor matrix + LR": [
+        "ClinNoteHG/Tuned Enriched Incidence Logistic Regression/results/test_predictions.csv",
+        [
+          "experiment",
+          "matched_graph_partitions"
+        ]
+      ],
+      "Pairwise KG": [
+        "ClinNoteHG/Pairwise Graph/results_transductive/test_predictions.csv",
+        null
+      ],
+      "Raw notes + LR": [
+        "Baseline/Raw Notes Matched Partitions/results/test_predictions.csv",
+        null
+      ]
+    }
+  },
+  "parameters": {
+    "seed": 42,
+    "n_bins": 4,
+    "bin_labels": [
+      "3\u201330",
+      "31\u201337",
+      "38\u201343",
+      "44\u201361"
+    ],
+    "n_bootstrap": 1000,
+    "reference_model": "ClinNoteHG"
+  },
+  "versions": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.7.2",
+    "matplotlib": "3.10.9"
+  }
+}

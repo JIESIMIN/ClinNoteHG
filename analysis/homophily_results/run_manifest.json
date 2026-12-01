@@ -1,0 +1,101 @@
+{
+  "created": "2026-12-01 03:38:26",
+  "inputs": {
+    "admissions": "ClinNoteHG/Hypergraph Construction/admission_order_model.csv",
+    "incidence_matrix": "ClinNoteHG/Enriched Hypergraph/ROC Threshold/results/incidence_matrix_enriched.npz",
+    "folds": "ClinNoteHG/Hypergraph Construction/training_results_2layer128_val_auc_f1/cv_splits.csv",
+    "patients": "MIMIC-III data/ADMISSIONS.csv",
+    "predictions": {
+      "ClinNoteHG": [
+        "ClinNoteHG/Enriched Hypergraph/ROC Threshold/results/test_predictions.csv",
+        null
+      ],
+      "ClinNoteHG w/o cross-admission MP": [
+        "ClinNoteHG/Ablation/message_passing_ablation_results/test_predictions.csv",
+        [
+          "model",
+          "no_cross_admission"
+        ]
+      ],
+      "Binary factor matrix + LR": [
+        "ClinNoteHG/Tuned Enriched Incidence Logistic Regression/results/test_predictions.csv",
+        [
+          "experiment",
+          "matched_graph_partitions"
+        ]
+      ],
+      "Pairwise KG": [
+        "ClinNoteHG/Pairwise Graph/results_transductive/test_predictions.csv",
+        null
+      ],
+      "Raw notes + LR": [
+        "Baseline/Raw Notes Matched Partitions/results/test_predictions.csv",
+        null
+      ]
+    }
+  },
+  "parameters": {
+    "seed": 42,
+    "k_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "min_neighbors": 1,
+    "n_permutations": 1000,
+    "neighbor_sets": {
+      "all": "All neighbors",
+      "other_patients": "Excluding the same patient's other admissions"
+    },
+    "step5_k_values": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "step5_neighbor_set": "all",
+    "n_bootstrap": 1000,
+    "reference_model": "ClinNoteHG",
+    "paper_k": 10,
+    "paper_widths_in": {
+      "column": 3.03,
+      "page": 6.3
+    }
+  },
+  "data": {
+    "admissions": 3543,
+    "readmitted": 943,
+    "factor_nodes": 798,
+    "patients": 2046
+  },
+  "versions": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.7.2",
+    "matplotlib": "3.10.9"
+  }
+}
